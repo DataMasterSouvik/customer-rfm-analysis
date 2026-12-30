@@ -1,0 +1,1001 @@
+CustomerID,Name,Email,Gender,Age,City,MaritalStatus,NumChildren,JoinDate,Frequency,Monetary,Recency,R_Score,F_Score,M_Score,RFM_Code,RFM_Total,Segment,AgeGroup
+CUST10000,Onkar Bhargava,pkeer@yahoo.com,Male,54,Delhi,Divorced,0,2021-02-22,23,21265.49,13,4,3,2,432,9,Potential Loyalists,41-55
+CUST10001,Divit Kohli,mkalita@sarin.com,Female,48,Kolkata,Married,0,2023-12-06,30,28654.31,35,3,5,5,355,13,Loyal Customers,41-55
+CUST10002,Kiara Behl,apteanay@hotmail.com,Male,75,Kolkata,Widowed,2,2023-08-23,24,23884.03,18,4,3,3,433,10,Potential Loyalists,56-75
+CUST10003,Vaibhav Sankar,bseshadri@choudhry.info,Male,62,Pune,Divorced,2,2022-11-17,25,24206.03,81,1,4,3,143,8,At Risk,56-75
+CUST10004,Shray D’Alia,bdhillon@toor-mall.com,Male,55,Delhi,Divorced,0,2022-12-04,19,25565.3,8,5,1,4,514,10,Big Spenders,41-55
+CUST10005,Fateh Sharaf,qkulkarni@gmail.com,Male,59,Jaipur,Single,3,2021-05-13,29,29459.82,24,4,5,5,455,14,Champions,56-75
+CUST10006,Khushi Wadhwa,craja@yahoo.com,Female,61,Hyderabad,Widowed,2,2021-11-12,28,27922.36,11,5,5,5,555,15,Champions,56-75
+CUST10007,Zeeshan Salvi,ira51@saini-kumar.com,Not Disclosed,32,Pune,Widowed,1,2021-08-10,15,14957.06,86,1,1,1,111,3,Lost,26-40
+CUST10008,Elakshi Trivedi,ayesha07@gmail.com,Female,32,Hyderabad,Widowed,4,2023-11-20,19,19479.25,3,5,1,2,512,8,Others,26-40
+CUST10009,Neelofar Chada,abramsolanki@madan.com,Male,44,Jaipur,Single,0,2021-11-20,25,22832.83,7,5,4,3,543,12,Loyal Customers,41-55
+CUST10010,Kashvi Goda,nirvi89@hotmail.com,Not Disclosed,73,Ahmedabad,Single,2,2022-04-18,20,20932.93,14,4,2,2,422,8,Potential Loyalists,56-75
+CUST10011,Vardaniya Varty,aaryahibala@virk-gopal.org,Not Disclosed,63,Jaipur,Widowed,1,2020-08-06,22,23159.47,17,4,2,3,423,9,Potential Loyalists,56-75
+CUST10012,Dishani Jhaveri,zeeshan50@hotmail.com,Not Disclosed,30,Ahmedabad,Divorced,1,2022-12-07,28,26626.07,59,2,5,4,254,11,Loyal Customers,26-40
+CUST10013,Amira Rama,myrachakrabarti@master.com,Female,72,Jaipur,Widowed,1,2022-11-15,19,14536.66,13,4,1,1,411,6,Others,56-75
+CUST10014,Arhaan Trivedi,vigadvik@amble-shroff.com,Male,48,Hyderabad,Widowed,1,2023-12-21,21,23325.0,32,3,2,3,323,8,Others,41-55
+CUST10015,Faiyaz Sur,riaan12@datta.com,Male,41,Jaipur,Divorced,0,2021-08-20,20,26315.71,6,5,2,4,524,11,Potential Loyalists,41-55
+CUST10016,Neelofar Sawhney,usarna@yahoo.com,Not Disclosed,50,Delhi,Married,1,2023-05-15,24,24607.24,4,5,3,4,534,12,Potential Loyalists,41-55
+CUST10017,Anay Dugal,aaina34@gmail.com,Female,41,Pune,Single,1,2022-08-03,25,21241.48,42,3,4,2,342,9,Loyal Customers,41-55
+CUST10018,Mahika Kalita,advikissac@badami.com,Female,63,Lucknow,Widowed,2,2021-08-26,19,20383.92,72,2,1,2,212,5,Others,56-75
+CUST10019,Inaaya  Thaman,hchoudhury@aurora.org,Male,50,Hyderabad,Single,2,2022-06-21,25,24529.64,155,1,4,4,144,9,At Risk,41-55
+CUST10020,Nirvi Raval,shanrohan@gmail.com,Not Disclosed,73,Jaipur,Married,1,2023-12-29,22,19111.42,4,5,2,2,522,9,Potential Loyalists,56-75
+CUST10021,Ryan Banik,rohan26@date.net,Female,72,Lucknow,Divorced,1,2021-06-23,20,18806.9,19,4,2,2,422,8,Potential Loyalists,56-75
+CUST10022,Kiara Tank,xchada@rastogi.biz,Female,60,Jaipur,Single,1,2024-04-24,15,21368.65,60,2,1,3,213,6,Others,56-75
+CUST10023,Divyansh Chauhan,bhaminiben@hotmail.com,Not Disclosed,50,Bangalore,Married,1,2021-06-05,27,30622.22,79,1,4,5,145,10,At Risk,41-55
+CUST10024,Dishani Krish,manjari64@brar.com,Male,48,Chennai,Married,3,2022-03-26,24,25362.43,8,5,3,4,534,12,Potential Loyalists,41-55
+CUST10025,Shayak Kala,pari16@gera.net,Female,49,Chennai,Widowed,1,2024-01-10,19,14074.55,4,5,1,1,511,7,Others,41-55
+CUST10026,Chirag Seshadri,bhavsarjayan@luthra.com,Not Disclosed,52,Lucknow,Divorced,1,2022-08-20,25,23621.41,69,2,4,3,243,9,Loyal Customers,41-55
+CUST10027,Kismat Kulkarni,shayak51@yahoo.com,Male,69,Hyderabad,Married,1,2023-10-21,20,22327.31,30,3,2,3,323,8,Others,56-75
+CUST10028,Himmat Mann,arnav61@verma-subramaniam.com,Male,73,Delhi,Divorced,0,2021-07-29,18,18921.46,11,5,1,2,512,8,Others,56-75
+CUST10029,Shlok Bhandari,mangalira@gmail.com,Not Disclosed,22,Delhi,Single,1,2024-02-06,24,27318.86,41,3,3,4,334,10,Big Spenders,18-25
+CUST10030,Priyansh Gopal,karnikraghav@gmail.com,Female,33,Ahmedabad,Single,2,2022-12-25,17,15128.23,72,2,1,1,211,4,Others,26-40
+CUST10031,Ritvik Ahuja,jhaverifarhan@chandra.org,Male,40,Ahmedabad,Single,0,2023-12-03,23,25724.97,35,3,3,4,334,10,Big Spenders,26-40
+CUST10032,Farhan Kar,indranilsharaf@kalla.net,Female,51,Bangalore,Divorced,2,2022-05-14,27,30688.06,44,2,4,5,245,11,Loyal Customers,41-55
+CUST10033,Ira Date,divyansh35@gmail.com,Female,47,Chennai,Widowed,1,2024-06-10,16,12485.71,1,5,1,1,511,7,Others,41-55
+CUST10034,Vedika Divan,uhayre@yahoo.com,Male,37,Kolkata,Divorced,1,2020-09-09,21,30387.64,153,1,2,5,125,8,Others,26-40
+CUST10035,Samar Rama,dassmadhav@hotmail.com,Male,34,Delhi,Divorced,3,2020-11-03,30,32232.78,29,3,5,5,355,13,Loyal Customers,26-40
+CUST10036,Nitara Gokhale,hrishitachawla@yahoo.com,Not Disclosed,31,Lucknow,Widowed,2,2023-11-19,17,12860.83,39,3,1,1,311,5,Others,26-40
+CUST10037,Taran Baria,shettyalia@gmail.com,Male,32,Mumbai,Widowed,0,2021-06-03,27,27130.43,107,1,4,4,144,9,At Risk,26-40
+CUST10038,Manikya Hayer,gadekabir@yahoo.com,Not Disclosed,28,Pune,Widowed,1,2023-05-07,24,23476.27,18,4,3,3,433,10,Potential Loyalists,26-40
+CUST10039,Nirvaan Ganesh,dasmadhup@swamy.biz,Male,58,Jaipur,Widowed,0,2023-12-12,22,23178.1,58,2,2,3,223,7,Others,56-75
+CUST10040,Ishita Vig,aptemyra@dhillon.info,Not Disclosed,19,Kolkata,Divorced,2,2020-11-18,23,24650.49,9,5,3,4,534,12,Potential Loyalists,18-25
+CUST10041,Divyansh Krishna,kumarnitya@gmail.com,Female,21,Ahmedabad,Married,4,2022-07-27,21,18174.28,95,1,2,2,122,5,Lost,18-25
+CUST10042,Hridaan Tara,emir89@yahoo.com,Male,37,Delhi,Single,1,2021-05-03,17,18488.29,69,2,1,2,212,5,Others,26-40
+CUST10043,Hridaan Mahajan,misha83@doctor.net,Female,65,Bangalore,Widowed,1,2021-02-10,30,29659.3,29,3,5,5,355,13,Loyal Customers,56-75
+CUST10044,Riya Venkataraman,vanya17@maharaj-dass.net,Male,18,Jaipur,Single,1,2021-03-31,23,28420.19,111,1,3,5,135,9,At Risk,18-25
+CUST10045,Aayush Hora,pranaykibe@gmail.com,Male,75,Lucknow,Widowed,0,2022-06-11,27,26609.66,11,5,4,4,544,13,Champions,56-75
+CUST10046,Kaira Andra,kavya29@biswas.com,Not Disclosed,57,Jaipur,Single,1,2023-12-12,30,30458.69,11,5,5,5,555,15,Champions,56-75
+CUST10047,Jayant Ramesh,aradhyaaggarwal@lalla.net,Female,24,Hyderabad,Widowed,1,2022-04-07,18,19168.24,30,3,1,2,312,6,Others,18-25
+CUST10048,Piya Reddy,sakshamkota@khatri.biz,Female,24,Kolkata,Divorced,1,2024-05-16,18,19989.84,30,3,1,2,312,6,Others,18-25
+CUST10049,Neelofar Choudhary,singhdiya@vyas.net,Male,38,Lucknow,Widowed,3,2022-01-03,34,35725.15,16,4,5,5,455,14,Champions,26-40
+CUST10050,Sahil Dixit,ivan79@gmail.com,Male,28,Hyderabad,Divorced,2,2023-10-31,17,19831.64,16,4,1,2,412,7,Others,26-40
+CUST10051,Mahika Kurian,indransdass@yahoo.com,Not Disclosed,68,Bangalore,Divorced,1,2024-03-20,23,24862.97,23,4,3,4,434,11,Potential Loyalists,56-75
+CUST10052,Bhamini Sangha,veer82@hotmail.com,Female,61,Delhi,Widowed,3,2021-07-02,23,22263.09,114,1,3,3,133,7,At Risk,56-75
+CUST10053,Eshani Bath,deolsara@gmail.com,Female,74,Jaipur,Widowed,2,2023-09-05,30,41674.56,29,3,5,5,355,13,Loyal Customers,56-75
+CUST10054,Ahana  Varghese,bsuresh@butala-gaba.info,Not Disclosed,33,Delhi,Single,0,2021-03-02,33,36861.79,20,4,5,5,455,14,Champions,26-40
+CUST10055,Lakshit Bhasin,qbhargava@yahoo.com,Male,28,Jaipur,Married,0,2021-02-10,27,26342.37,5,5,4,4,544,13,Champions,26-40
+CUST10056,Uthkarsh Shere,evakanda@anne.org,Female,56,Jaipur,Divorced,1,2021-10-03,30,32921.23,32,3,5,5,355,13,Loyal Customers,56-75
+CUST10057,Lagan Chadha,hrishitachaudhry@yahoo.com,Female,25,Ahmedabad,Married,3,2021-08-09,21,21213.26,131,1,2,2,122,5,Lost,18-25
+CUST10058,Pihu Kapoor,ayesha61@mangal.com,Not Disclosed,67,Pune,Married,1,2021-11-24,24,22180.19,61,2,3,3,233,8,At Risk,56-75
+CUST10059,Zara Arora,mahajanritvik@sidhu.com,Male,38,Mumbai,Widowed,0,2021-10-13,23,21670.18,19,4,3,3,433,10,Potential Loyalists,26-40
+CUST10060,Kaira Swaminathan,rkrishnamurthy@yahoo.com,Male,71,Bangalore,Divorced,0,2020-11-22,26,29647.63,32,3,4,5,345,12,Loyal Customers,56-75
+CUST10061,Aarav Bhatia,tgill@hotmail.com,Not Disclosed,68,Kolkata,Single,1,2023-10-20,21,19094.82,5,5,2,2,522,9,Potential Loyalists,56-75
+CUST10062,Vardaniya Setty,sabharwaluthkarsh@yahoo.com,Male,54,Delhi,Divorced,1,2022-04-10,27,30194.73,18,4,4,5,445,13,Champions,41-55
+CUST10063,Ranbir Ravi,hrama@sharma-sawhney.com,Female,54,Jaipur,Single,1,2021-06-10,22,19584.72,72,2,2,2,222,6,Others,41-55
+CUST10064,Alisha Rao,eshani06@kala.org,Female,24,Mumbai,Divorced,0,2023-07-25,26,20293.07,33,3,4,2,342,9,Loyal Customers,18-25
+CUST10065,Bhamini Sharma,mohanlal06@rau.biz,Not Disclosed,18,Delhi,Widowed,0,2023-01-22,13,15173.99,104,1,1,1,111,3,Lost,18-25
+CUST10066,Jayesh Sinha,ghoshprerak@jha.net,Male,30,Hyderabad,Widowed,0,2023-11-26,19,16980.34,26,3,1,1,311,5,Others,26-40
+CUST10067,Anahi Thaman,dchad@hotmail.com,Female,28,Hyderabad,Married,2,2021-11-12,27,28540.52,178,1,4,5,145,10,At Risk,26-40
+CUST10068,Diya Bawa,goeldarshit@hotmail.com,Male,45,Kolkata,Divorced,1,2020-10-07,20,26811.92,35,3,2,4,324,9,Big Spenders,41-55
+CUST10069,Ivan Kulkarni,iyermyra@devi.com,Not Disclosed,48,Chennai,Single,0,2022-06-16,27,29745.91,7,5,4,5,545,14,Champions,41-55
+CUST10070,Miraan Wali,darshit18@hotmail.com,Female,20,Mumbai,Single,2,2022-10-27,25,23412.36,28,3,4,3,343,10,Loyal Customers,18-25
+CUST10071,Diya Mallick,rohansachdeva@saxena.com,Female,64,Lucknow,Divorced,1,2022-02-20,27,21414.22,50,2,4,3,243,9,Loyal Customers,56-75
+CUST10072,Vihaan Mand,anyasubramanian@yahoo.com,Female,43,Delhi,Single,3,2022-02-01,20,19269.82,62,2,2,2,222,6,Others,41-55
+CUST10073,Saanvi Choudhry,nitaraaurora@hotmail.com,Not Disclosed,47,Delhi,Divorced,0,2024-04-05,22,25019.24,7,5,2,4,524,11,Potential Loyalists,41-55
+CUST10074,Adah Sidhu,kanav12@kapadia.com,Not Disclosed,67,Jaipur,Widowed,2,2022-04-15,18,15022.48,73,2,1,1,211,4,Others,56-75
+CUST10075,Amira Lall,vanyabiswas@kannan.biz,Female,29,Jaipur,Married,1,2023-02-25,16,14250.63,30,3,1,1,311,5,Others,26-40
+CUST10076,Saanvi Chauhan,beramanikya@yahoo.com,Male,41,Delhi,Divorced,0,2021-08-06,27,34412.15,16,4,4,5,445,13,Champions,41-55
+CUST10077,Divyansh Chander,tailorkimaya@walia.com,Female,23,Lucknow,Divorced,3,2021-12-10,13,15500.23,145,1,1,1,111,3,Lost,18-25
+CUST10078,Shlok Saini,rameshrania@gmail.com,Female,37,Mumbai,Divorced,0,2022-09-05,21,19157.39,171,1,2,2,122,5,Lost,26-40
+CUST10079,Yakshit Dada,wgulati@gmail.com,Not Disclosed,75,Ahmedabad,Married,1,2020-12-23,25,27773.87,183,1,4,4,144,9,At Risk,56-75
+CUST10080,Raunak Kashyap,alishasehgal@yahoo.com,Not Disclosed,57,Lucknow,Single,0,2021-07-23,14,15268.83,162,1,1,1,111,3,Lost,56-75
+CUST10081,Kiara Bhakta,bajajabram@varughese.com,Male,69,Hyderabad,Widowed,0,2021-12-23,28,25631.41,19,4,5,4,454,13,Champions,56-75
+CUST10082,Kavya Dhawan,wbuch@borra.com,Not Disclosed,73,Delhi,Single,0,2024-05-09,31,31861.25,37,3,5,5,355,13,Loyal Customers,56-75
+CUST10083,Nitya Madan,idatta@kashyap.com,Male,36,Chennai,Widowed,1,2022-03-22,24,24797.15,77,2,3,4,234,9,At Risk,26-40
+CUST10084,Armaan Loyal,arnavdevan@kalita.com,Male,24,Jaipur,Divorced,0,2024-06-05,20,20105.38,18,4,2,2,422,8,Potential Loyalists,18-25
+CUST10085,Navya Bhattacharyya,nitarakapur@yahoo.com,Not Disclosed,29,Bangalore,Married,4,2020-09-09,24,22091.69,39,3,3,3,333,9,Others,26-40
+CUST10086,Pranay Rege,bijuraja@chahal.org,Female,37,Delhi,Divorced,0,2021-12-23,23,21872.11,11,5,3,3,533,11,Potential Loyalists,26-40
+CUST10087,Sumer Mahal,riyawable@hotmail.com,Male,27,Jaipur,Single,2,2023-07-18,18,15909.34,1,5,1,1,511,7,Others,26-40
+CUST10088,Riya Deol,jayesh12@chaudry.com,Not Disclosed,69,Jaipur,Married,0,2022-05-18,22,24331.62,2,5,2,3,523,10,Potential Loyalists,56-75
+CUST10089,Drishya Keer,dugararnav@gmail.com,Female,52,Bangalore,Single,2,2020-10-19,23,17913.55,126,1,3,1,131,5,At Risk,41-55
+CUST10090,Ahana  Salvi,tsingh@arora-shan.net,Not Disclosed,33,Ahmedabad,Single,2,2022-11-01,26,25428.01,26,3,4,4,344,11,Loyal Customers,26-40
+CUST10091,Ojas Sura,doraarhaan@yahoo.com,Female,69,Kolkata,Divorced,1,2021-09-21,16,14476.47,101,1,1,1,111,3,Lost,56-75
+CUST10092,Saksham Shah,yashvi61@doshi.com,Not Disclosed,47,Mumbai,Widowed,2,2020-10-27,22,17625.85,92,1,2,1,121,4,Lost,41-55
+CUST10093,Shalv Gara,iben@hotmail.com,Male,34,Pune,Single,2,2022-09-17,26,23731.27,76,2,4,3,243,9,Loyal Customers,26-40
+CUST10094,Eshani Mammen,shanaya23@hayer-lad.com,Female,54,Mumbai,Single,2,2024-01-15,20,18993.77,8,5,2,2,522,9,Potential Loyalists,41-55
+CUST10095,Shray Bhatnagar,doctoryasmin@loke.com,Not Disclosed,26,Lucknow,Married,0,2020-12-27,26,31143.28,3,5,4,5,545,14,Champions,26-40
+CUST10096,Purab Gaba,bordesamar@gaba.org,Female,43,Lucknow,Widowed,0,2021-12-06,28,24580.51,21,4,5,4,454,13,Champions,41-55
+CUST10097,Ranbir Khatri,seher61@hotmail.com,Male,32,Pune,Single,0,2020-11-12,19,20866.06,244,1,1,2,112,4,Lost,26-40
+CUST10098,Himmat Bajwa,vardaniya39@hotmail.com,Female,50,Pune,Married,0,2023-12-25,29,25677.14,20,4,5,4,454,13,Champions,41-55
+CUST10099,Yasmin Rout,ddube@hotmail.com,Female,61,Pune,Married,2,2022-01-06,20,19215.59,85,1,2,2,122,5,Lost,56-75
+CUST10100,Aniruddh Borah,jivikabhavsar@gmail.com,Female,53,Lucknow,Divorced,4,2022-01-08,26,22368.02,11,5,4,3,543,12,Loyal Customers,41-55
+CUST10101,Samiha Rao,mahajanpihu@saxena-bera.com,Male,21,Delhi,Divorced,0,2021-05-11,30,31308.12,43,2,5,5,255,12,Loyal Customers,18-25
+CUST10102,Mohanlal Mangal,sundarammadhav@tripathi.biz,Male,37,Ahmedabad,Divorced,2,2021-09-08,25,28145.06,22,4,4,5,445,13,Champions,26-40
+CUST10103,Aradhya Savant,krishram@yahoo.com,Female,28,Pune,Single,3,2020-08-31,19,17131.91,6,5,1,1,511,7,Others,26-40
+CUST10104,Aarna Kara,yasminkhosla@hotmail.com,Not Disclosed,50,Lucknow,Widowed,0,2024-04-03,29,25287.92,40,3,5,4,354,12,Loyal Customers,41-55
+CUST10105,Yuvraj  Chaudhuri,fkurian@jaggi.net,Female,45,Hyderabad,Single,1,2020-11-18,17,15460.38,1,5,1,1,511,7,Others,41-55
+CUST10106,Arnav Goda,chandranrohan@hotmail.com,Female,63,Chennai,Widowed,1,2023-12-17,23,28357.19,132,1,3,5,135,9,At Risk,56-75
+CUST10107,Hrishita Bhasin,urvi89@hotmail.com,Male,52,Mumbai,Single,2,2023-07-07,31,29891.15,31,3,5,5,355,13,Loyal Customers,41-55
+CUST10108,Hrishita Tank,alisha42@hotmail.com,Not Disclosed,24,Ahmedabad,Single,4,2021-10-10,21,17499.82,59,2,2,1,221,5,Others,18-25
+CUST10109,Ira Som,myra06@sahota.com,Male,67,Lucknow,Single,1,2022-06-19,20,19262.11,16,4,2,2,422,8,Potential Loyalists,56-75
+CUST10110,Raunak Sahni,bathaarush@desai-kata.com,Male,72,Kolkata,Widowed,1,2022-05-13,19,19104.42,4,5,1,2,512,8,Others,56-75
+CUST10111,Myra Shere,vidur71@yahoo.com,Female,46,Bangalore,Widowed,4,2023-12-17,29,26939.12,25,3,5,4,354,12,Loyal Customers,41-55
+CUST10112,Zeeshan Borah,pranaygour@raja.biz,Male,45,Lucknow,Widowed,3,2022-01-30,24,28662.05,11,5,3,5,535,13,Potential Loyalists,41-55
+CUST10113,Seher Kade,xganesh@yahoo.com,Not Disclosed,36,Ahmedabad,Married,1,2021-09-02,27,29867.71,6,5,4,5,545,14,Champions,26-40
+CUST10114,Yakshit Sehgal,balayhansh@gmail.com,Not Disclosed,18,Hyderabad,Widowed,1,2021-06-28,24,23163.03,105,1,3,3,133,7,At Risk,18-25
+CUST10115,Samiha Arya,indrans71@sachar-sengupta.com,Male,58,Lucknow,Married,2,2021-03-18,18,15766.28,33,3,1,1,311,5,Others,56-75
+CUST10116,Dhruv Kala,hazelkakar@bajwa-sachdev.com,Male,29,Ahmedabad,Married,1,2024-02-15,19,26530.97,17,4,1,4,414,9,Big Spenders,26-40
+CUST10117,Oorja Shanker,piya42@swaminathan-sundaram.com,Female,37,Lucknow,Divorced,2,2023-09-13,30,23458.25,3,5,5,3,553,13,Loyal Customers,26-40
+CUST10118,Parinaaz Rout,qbhatia@din-sanghvi.net,Female,68,Bangalore,Divorced,1,2023-12-02,19,17262.89,53,2,1,1,211,4,Others,56-75
+CUST10119,Farhan Raman,bordeveer@hotmail.com,Male,67,Hyderabad,Widowed,0,2022-09-10,22,23284.31,27,3,2,3,323,8,Others,56-75
+CUST10120,Ivan Lad,isharaf@yahoo.com,Male,75,Mumbai,Single,1,2024-06-04,17,24587.02,63,2,1,4,214,7,Others,56-75
+CUST10121,Myra Wason,aradhya10@saha.com,Male,52,Ahmedabad,Married,0,2024-04-08,24,21757.67,16,4,3,3,433,10,Potential Loyalists,41-55
+CUST10122,Rohan Sidhu,diyadevan@sastry-dasgupta.biz,Female,54,Ahmedabad,Widowed,1,2020-10-24,12,12595.31,37,3,1,1,311,5,Others,41-55
+CUST10123,Onkar Chatterjee,latamahika@hotmail.com,Female,66,Jaipur,Divorced,0,2021-03-16,17,13590.87,25,3,1,1,311,5,Others,56-75
+CUST10124,Purab Dey,priyansh73@yahoo.com,Female,63,Pune,Divorced,1,2021-03-17,30,31363.84,128,1,5,5,155,11,At Risk,56-75
+CUST10125,Nakul Gara,seherwable@saran.com,Female,39,Lucknow,Widowed,0,2022-02-20,21,20067.81,57,2,2,2,222,6,Others,26-40
+CUST10126,Eva Sant,sakshamrastogi@khatri-gala.com,Female,42,Hyderabad,Single,4,2020-10-27,19,19025.72,32,3,1,2,312,6,Others,41-55
+CUST10127,Rasha Dave,raviheer@bakshi.com,Not Disclosed,56,Jaipur,Married,4,2021-02-12,25,22845.44,27,3,4,3,343,10,Loyal Customers,56-75
+CUST10128,Damini Mander,agade@gmail.com,Female,56,Jaipur,Widowed,3,2021-07-15,23,31648.97,51,2,3,5,235,10,At Risk,56-75
+CUST10129,Mannat Choudhary,ranbirsangha@vasa.org,Not Disclosed,37,Bangalore,Widowed,2,2024-01-26,25,19982.36,8,5,4,2,542,11,Loyal Customers,26-40
+CUST10130,Akarsh Bhat,hiran14@gmail.com,Not Disclosed,30,Chennai,Single,2,2023-08-19,25,23137.08,69,2,4,3,243,9,Loyal Customers,26-40
+CUST10131,Shray Barad,doctorsamar@desai.com,Not Disclosed,45,Kolkata,Divorced,3,2023-06-22,30,32229.5,5,5,5,5,555,15,Champions,41-55
+CUST10132,Dhanush Boase,saira31@hotmail.com,Not Disclosed,64,Delhi,Widowed,4,2022-02-10,19,15169.54,43,2,1,1,211,4,Others,56-75
+CUST10133,Aayush Kurian,godazaina@hotmail.com,Male,58,Ahmedabad,Single,1,2021-12-21,22,17839.95,9,5,2,1,521,8,Potential Loyalists,56-75
+CUST10134,Mahika Virk,rbath@hotmail.com,Not Disclosed,27,Kolkata,Divorced,2,2023-08-27,28,26477.91,88,1,5,4,154,10,At Risk,26-40
+CUST10135,Jivika Kadakia,madhup48@gmail.com,Male,70,Lucknow,Single,1,2023-03-20,30,26564.24,10,5,5,4,554,14,Champions,56-75
+CUST10136,Jayant Dara,idevan@dass.com,Female,69,Kolkata,Divorced,0,2020-10-20,37,29558.13,25,3,5,5,355,13,Loyal Customers,56-75
+CUST10137,Anika Bhatnagar,sharmaumang@gmail.com,Female,49,Bangalore,Widowed,1,2022-10-30,14,14635.65,5,5,1,1,511,7,Others,41-55
+CUST10138,Inaaya  Mall,alia22@mann.com,Female,50,Delhi,Widowed,0,2023-05-11,20,23618.99,62,2,2,3,223,7,Others,41-55
+CUST10139,Tejas Wali,indransvala@yahoo.com,Male,60,Pune,Single,0,2022-08-19,22,22869.38,81,1,2,3,123,6,Others,56-75
+CUST10140,Yuvaan Bhargava,ritvik90@agrawal.com,Not Disclosed,28,Delhi,Widowed,2,2024-02-13,18,18191.01,40,3,1,2,312,6,Others,26-40
+CUST10141,Amira Aurora,xdevi@yahoo.com,Female,56,Ahmedabad,Married,1,2022-03-10,20,26893.44,105,1,2,4,124,7,Others,56-75
+CUST10142,Baiju Bawa,royrenee@hotmail.com,Male,74,Chennai,Divorced,0,2022-04-20,21,18384.71,104,1,2,2,122,5,Lost,56-75
+CUST10143,Faiyaz Raj,ishita49@gokhale.com,Not Disclosed,71,Jaipur,Divorced,1,2020-07-29,25,24155.01,33,3,4,3,343,10,Loyal Customers,56-75
+CUST10144,Emir Mand,farhansoni@gmail.com,Not Disclosed,65,Mumbai,Married,0,2024-07-08,31,28005.14,3,5,5,5,555,15,Champions,56-75
+CUST10145,Aarna Wable,nirvi09@yahoo.com,Not Disclosed,63,Jaipur,Divorced,1,2024-06-21,20,17762.44,1,5,2,1,521,8,Potential Loyalists,56-75
+CUST10146,Taimur Din,ssur@gmail.com,Not Disclosed,32,Kolkata,Widowed,0,2022-05-04,20,19410.93,138,1,2,2,122,5,Lost,26-40
+CUST10147,Bhavin Garde,inaaya-rout@kohli.com,Female,73,Lucknow,Divorced,2,2023-04-11,24,21808.06,83,1,3,3,133,7,At Risk,56-75
+CUST10148,Anvi Yadav,lraval@sehgal-comar.com,Female,57,Hyderabad,Single,3,2023-01-20,34,33617.24,40,3,5,5,355,13,Loyal Customers,56-75
+CUST10149,Shalv Saha,esharaf@koshy-sachdev.com,Not Disclosed,43,Chennai,Widowed,3,2021-08-18,28,24635.16,49,2,5,4,254,11,Loyal Customers,41-55
+CUST10150,Yakshit Madan,ideol@ahuja.biz,Male,68,Ahmedabad,Married,0,2022-05-31,19,19246.11,93,1,1,2,112,4,Lost,56-75
+CUST10151,Neysa Barad,ysinha@krishnamurthy.com,Not Disclosed,28,Lucknow,Widowed,1,2021-01-14,25,26887.19,210,1,4,4,144,9,At Risk,26-40
+CUST10152,Indrans Lala,advik76@sarraf.com,Not Disclosed,27,Lucknow,Divorced,1,2024-06-23,26,29234.49,3,5,4,5,545,14,Champions,26-40
+CUST10153,Aarush Magar,qbuch@garg.com,Male,26,Bangalore,Widowed,1,2022-11-11,21,20399.19,33,3,2,2,322,7,Others,26-40
+CUST10154,Jayant Guha,aaryahidalal@kuruvilla.com,Female,33,Delhi,Married,2,2020-11-24,23,20635.04,272,1,3,2,132,6,At Risk,26-40
+CUST10155,Nishith Issac,mandernayantara@gmail.com,Female,22,Delhi,Married,1,2023-07-21,19,16764.21,38,3,1,1,311,5,Others,18-25
+CUST10156,Jhanvi Batta,ladnakul@gmail.com,Female,24,Bangalore,Single,0,2022-03-22,17,16016.11,174,1,1,1,111,3,Lost,18-25
+CUST10157,Anahita Dewan,kimayabhavsar@hotmail.com,Not Disclosed,19,Hyderabad,Single,1,2020-08-30,32,23516.38,2,5,5,3,553,13,Loyal Customers,18-25
+CUST10158,Trisha Loke,kmalhotra@hotmail.com,Not Disclosed,70,Lucknow,Widowed,1,2023-08-02,24,29484.01,7,5,3,5,535,13,Potential Loyalists,56-75
+CUST10159,Zara Chaudhry,taran24@hotmail.com,Female,25,Lucknow,Married,0,2022-04-04,20,21495.83,171,1,2,3,123,6,Others,18-25
+CUST10160,Vanya Sen,shayak24@date-ghosh.biz,Female,32,Pune,Widowed,1,2021-10-06,28,33240.71,70,2,5,5,255,12,Loyal Customers,26-40
+CUST10161,Abram Borde,mamooty31@luthra.net,Male,32,Hyderabad,Divorced,1,2021-10-05,26,28065.93,296,1,4,5,145,10,At Risk,26-40
+CUST10162,Kashvi Boase,msawhney@gmail.com,Not Disclosed,42,Hyderabad,Widowed,2,2022-05-26,15,16671.72,42,3,1,1,311,5,Others,41-55
+CUST10163,Indrans Srivastava,shenoyyuvaan@joshi-sanghvi.com,Female,49,Lucknow,Single,3,2023-03-27,27,25634.43,13,4,4,4,444,12,Champions,41-55
+CUST10164,Pari Luthra,vaibhavboase@chaudhuri-sahota.biz,Male,20,Mumbai,Single,3,2023-02-02,21,26321.66,9,5,2,4,524,11,Potential Loyalists,18-25
+CUST10165,Mamooty Dixit,ayesha84@kurian.com,Female,74,Kolkata,Divorced,3,2022-02-03,26,19192.62,11,5,4,2,542,11,Loyal Customers,56-75
+CUST10166,Akarsh Dhillon,tanya74@balakrishnan.com,Female,28,Bangalore,Single,0,2023-07-29,20,20249.47,18,4,2,2,422,8,Potential Loyalists,26-40
+CUST10167,Mohanlal Tara,varmaadira@raj.com,Male,74,Jaipur,Single,1,2021-04-03,18,15608.84,25,3,1,1,311,5,Others,56-75
+CUST10168,Gatik Zachariah,hsahota@talwar.org,Female,26,Delhi,Widowed,2,2022-09-20,13,11735.21,50,2,1,1,211,4,Others,26-40
+CUST10169,Saanvi Bhasin,esaini@rana.com,Female,75,Mumbai,Single,1,2021-08-28,23,19834.11,75,2,3,2,232,7,At Risk,56-75
+CUST10170,Oorja Sampath,xdevan@kade.info,Not Disclosed,71,Bangalore,Single,3,2023-04-16,23,18648.32,59,2,3,2,232,7,At Risk,56-75
+CUST10171,Kabir Mammen,cshetty@chhabra-hegde.net,Male,45,Delhi,Married,0,2020-12-27,25,26021.7,70,2,4,4,244,10,Loyal Customers,41-55
+CUST10172,Nirvaan Batta,vaidyaaarna@chandra-chadha.org,Not Disclosed,26,Ahmedabad,Married,2,2024-01-27,26,33993.03,32,3,4,5,345,12,Loyal Customers,26-40
+CUST10173,Diya Hans,mehulgole@hotmail.com,Female,39,Ahmedabad,Divorced,2,2022-09-16,19,22324.73,11,5,1,3,513,9,Others,26-40
+CUST10174,Shlok Zachariah,nbains@walla.com,Male,33,Mumbai,Married,1,2024-04-22,29,29017.0,1,5,5,5,555,15,Champions,26-40
+CUST10175,Keya Krishna,zbatra@upadhyay.com,Not Disclosed,62,Jaipur,Single,3,2022-07-27,20,20311.49,169,1,2,2,122,5,Lost,56-75
+CUST10176,Sumer Keer,banand@raja-shere.com,Not Disclosed,44,Jaipur,Married,2,2022-04-02,29,32829.85,63,2,5,5,255,12,Loyal Customers,41-55
+CUST10177,Kimaya Raja,venkateshmahika@yahoo.com,Not Disclosed,45,Delhi,Divorced,2,2023-12-16,22,22238.59,3,5,2,3,523,10,Potential Loyalists,41-55
+CUST10178,Elakshi Subramanian,badamikaira@amble.com,Not Disclosed,66,Delhi,Divorced,0,2022-05-04,31,27393.78,49,2,5,4,254,11,Loyal Customers,56-75
+CUST10179,Suhana Majumdar,keya17@barman.info,Male,27,Mumbai,Married,3,2022-01-03,32,36781.37,42,3,5,5,355,13,Loyal Customers,26-40
+CUST10180,Ishaan Gaba,hunarwason@hotmail.com,Male,21,Delhi,Widowed,1,2021-12-30,34,33987.78,10,5,5,5,555,15,Champions,18-25
+CUST10181,Yuvaan Dutt,shlok49@yahoo.com,Male,38,Mumbai,Married,1,2021-03-16,22,27047.95,84,1,2,4,124,7,Others,26-40
+CUST10182,Tiya Rau,tanya68@mangat-srivastava.org,Female,60,Bangalore,Widowed,2,2020-09-25,32,34487.06,8,5,5,5,555,15,Champions,56-75
+CUST10183,Rhea Chada,ibarman@yahoo.com,Female,19,Jaipur,Divorced,0,2020-12-05,26,27556.79,2,5,4,4,544,13,Champions,18-25
+CUST10184,Miraan Cheema,saira70@kunda.com,Female,23,Ahmedabad,Single,3,2022-12-01,25,30228.38,74,2,4,5,245,11,Loyal Customers,18-25
+CUST10185,Ira Dugar,ela20@yahoo.com,Male,64,Ahmedabad,Divorced,2,2024-01-26,23,19254.17,9,5,3,2,532,10,Potential Loyalists,56-75
+CUST10186,Yasmin Shenoy,dugarzeeshan@bumb.com,Female,68,Kolkata,Single,3,2024-01-14,22,25731.73,27,3,2,4,324,9,Big Spenders,56-75
+CUST10187,Kabir Zacharia,farhanraj@raj.com,Female,24,Kolkata,Married,1,2023-08-01,30,37627.78,14,4,5,5,455,14,Champions,18-25
+CUST10188,Amira Chaudhari,amani59@goel.com,Male,39,Chennai,Widowed,4,2023-08-23,24,22906.42,1,5,3,3,533,11,Potential Loyalists,26-40
+CUST10189,Arhaan Butala,agrawalmanikya@gmail.com,Not Disclosed,48,Delhi,Married,2,2020-08-19,18,17311.5,75,2,1,1,211,4,Others,41-55
+CUST10190,Arhaan Lalla,ahana-dhawan@korpal.com,Female,51,Jaipur,Single,3,2022-10-21,26,21310.69,133,1,4,2,142,7,At Risk,41-55
+CUST10191,Neysa Bansal,kanavsani@dixit.org,Female,65,Bangalore,Married,1,2021-12-15,20,19792.84,12,4,2,2,422,8,Potential Loyalists,56-75
+CUST10192,Akarsh Kohli,sahnimishti@salvi.biz,Not Disclosed,38,Delhi,Widowed,1,2022-08-04,24,26193.06,60,2,3,4,234,9,At Risk,26-40
+CUST10193,Shayak Bansal,ratikurian@yahoo.com,Not Disclosed,22,Mumbai,Divorced,2,2024-02-04,24,26881.66,94,1,3,4,134,8,At Risk,18-25
+CUST10194,Kismat Sangha,rbutala@hotmail.com,Not Disclosed,52,Chennai,Widowed,0,2024-02-26,26,23410.05,16,4,4,3,443,11,Loyal Customers,41-55
+CUST10195,Jivika Singhal,onkar40@hotmail.com,Female,35,Chennai,Single,1,2024-01-22,30,28863.54,10,5,5,5,555,15,Champions,26-40
+CUST10196,Vardaniya Karnik,mehul87@gmail.com,Male,38,Chennai,Divorced,1,2023-10-18,35,37738.94,6,5,5,5,555,15,Champions,26-40
+CUST10197,Shamik Sarin,bvenkataraman@rege.com,Female,35,Pune,Widowed,3,2023-07-20,26,26897.07,7,5,4,4,544,13,Champions,26-40
+CUST10198,Onkar Sheth,uthkarsh05@dubey-raja.com,Not Disclosed,42,Delhi,Single,0,2024-04-12,15,10974.66,17,4,1,1,411,6,Others,41-55
+CUST10199,Shalv Bhasin,vanyasant@jayaraman-ramanathan.com,Not Disclosed,49,Lucknow,Divorced,2,2021-06-17,26,28694.82,43,2,4,5,245,11,Loyal Customers,41-55
+CUST10200,Nayantara Sarma,romil46@lall-kashyap.com,Not Disclosed,54,Chennai,Divorced,4,2021-07-25,24,22765.35,7,5,3,3,533,11,Potential Loyalists,41-55
+CUST10201,Yuvraj  D’Alia,mohanlalchoudhury@saxena.biz,Not Disclosed,41,Kolkata,Divorced,1,2024-07-28,37,32752.44,9,5,5,5,555,15,Champions,41-55
+CUST10202,Saira Doctor,sawhneyrenee@hotmail.com,Female,52,Jaipur,Married,0,2021-06-20,17,15720.88,21,4,1,1,411,6,Others,41-55
+CUST10203,Charvi Chada,goyaladira@garg.net,Female,61,Hyderabad,Married,3,2021-11-18,28,28432.83,139,1,5,5,155,11,At Risk,56-75
+CUST10204,Lavanya Bhalla,aaryahi04@gmail.com,Male,67,Kolkata,Single,2,2022-08-28,23,25724.35,7,5,3,4,534,12,Potential Loyalists,56-75
+CUST10205,Farhan Krishna,adira53@behl.net,Not Disclosed,61,Ahmedabad,Single,0,2023-04-17,24,26565.7,55,2,3,4,234,9,At Risk,56-75
+CUST10206,Hansh Dhingra,chopraaarav@balasubramanian.com,Male,58,Lucknow,Single,3,2022-10-05,27,26817.06,59,2,4,4,244,10,Loyal Customers,56-75
+CUST10207,Aayush Badal,vardaniya09@gmail.com,Male,59,Bangalore,Widowed,0,2020-11-08,26,28952.6,11,5,4,5,545,14,Champions,56-75
+CUST10208,Anaya Chaudhry,kavya88@yahoo.com,Female,75,Pune,Divorced,0,2022-12-14,16,17657.55,8,5,1,1,511,7,Others,56-75
+CUST10209,Jivin Cheema,darivana@hotmail.com,Male,56,Pune,Married,1,2024-05-09,19,16856.76,30,3,1,1,311,5,Others,56-75
+CUST10210,Shalv Gade,anandjivika@gmail.com,Not Disclosed,41,Jaipur,Married,2,2022-07-02,27,18133.04,176,1,4,1,141,6,At Risk,41-55
+CUST10211,Tara Chanda,jayeshdoshi@balan.com,Not Disclosed,22,Ahmedabad,Widowed,0,2022-09-22,32,25814.05,55,2,5,4,254,11,Loyal Customers,18-25
+CUST10212,Indrajit D’Alia,shray09@kant.com,Not Disclosed,52,Kolkata,Widowed,0,2020-11-03,22,17665.76,18,4,2,1,421,7,Potential Loyalists,41-55
+CUST10213,Fateh Balakrishnan,shenoysamiha@bassi.com,Not Disclosed,74,Jaipur,Widowed,0,2023-05-27,26,28117.87,29,3,4,5,345,12,Loyal Customers,56-75
+CUST10214,Riya Date,sairababu@hotmail.com,Female,18,Hyderabad,Divorced,2,2024-07-25,26,29119.83,38,3,4,5,345,12,Loyal Customers,18-25
+CUST10215,Shaan Gill,qsinghal@hotmail.com,Not Disclosed,18,Jaipur,Single,2,2021-08-24,24,25493.96,29,3,3,4,334,10,Big Spenders,18-25
+CUST10216,Dhruv Kala,vvyas@ramakrishnan.com,Not Disclosed,74,Chennai,Divorced,1,2022-03-15,24,20627.49,122,1,3,2,132,6,At Risk,56-75
+CUST10217,Trisha Sur,hazel45@yahoo.com,Not Disclosed,70,Jaipur,Widowed,2,2021-08-05,26,27910.2,5,5,4,5,545,14,Champions,56-75
+CUST10218,Tejas Goda,gkeer@gmail.com,Not Disclosed,37,Pune,Divorced,0,2022-04-25,23,23642.45,20,4,3,3,433,10,Potential Loyalists,26-40
+CUST10219,Romil Chad,irasawhney@hotmail.com,Female,55,Bangalore,Married,0,2022-02-24,17,21800.85,76,2,1,3,213,6,Others,41-55
+CUST10220,Amira Roy,ishaanbaral@date.com,Male,45,Lucknow,Single,1,2021-03-18,38,30040.29,3,5,5,5,555,15,Champions,41-55
+CUST10221,Anika Dubey,jbose@wali-kar.com,Female,36,Mumbai,Single,3,2021-04-21,33,28872.22,100,1,5,5,155,11,At Risk,26-40
+CUST10222,Piya Dugar,anviloke@bajaj.com,Male,42,Ahmedabad,Widowed,0,2024-03-02,21,20515.54,119,1,2,2,122,5,Lost,41-55
+CUST10223,Sara Goswami,shlok12@yahoo.com,Female,58,Pune,Divorced,1,2023-05-03,25,26611.33,35,3,4,4,344,11,Loyal Customers,56-75
+CUST10224,Mannat Sawhney,dasguptaromil@manda-jaggi.com,Male,48,Chennai,Married,1,2020-09-17,17,19854.87,255,1,1,2,112,4,Lost,41-55
+CUST10225,Mehul Dhillon,divitbir@gour.com,Male,29,Ahmedabad,Divorced,3,2022-02-07,20,18310.12,3,5,2,2,522,9,Potential Loyalists,26-40
+CUST10226,Manikya Barad,cvenkataraman@hotmail.com,Not Disclosed,68,Ahmedabad,Widowed,0,2021-03-04,24,22484.42,115,1,3,3,133,7,At Risk,56-75
+CUST10227,Jivin Kunda,adahsuri@gmail.com,Not Disclosed,36,Kolkata,Divorced,1,2022-10-01,25,26177.49,4,5,4,4,544,13,Champions,26-40
+CUST10228,Manikya Singh,trishachawla@bumb.com,Female,31,Pune,Widowed,2,2021-10-02,18,18761.56,18,4,1,2,412,7,Others,26-40
+CUST10229,Vardaniya Gole,parinaazsarin@bassi.com,Male,22,Bangalore,Married,4,2021-05-10,28,25941.54,109,1,5,4,154,10,At Risk,18-25
+CUST10230,Ivan Mani,sakshamwalia@majumdar-badami.com,Male,64,Mumbai,Single,0,2023-02-18,26,26053.58,97,1,4,4,144,9,At Risk,56-75
+CUST10231,Charvi Mammen,aradhyabandi@hotmail.com,Female,67,Delhi,Widowed,2,2024-03-15,26,30189.9,33,3,4,5,345,12,Loyal Customers,56-75
+CUST10232,Lavanya Dutt,agara@deep.com,Male,71,Mumbai,Single,1,2021-12-06,20,18169.69,72,2,2,2,222,6,Others,56-75
+CUST10233,Shaan Chowdhury,ojas47@yahoo.com,Male,53,Hyderabad,Widowed,1,2020-08-27,29,21753.15,78,1,5,3,153,9,At Risk,41-55
+CUST10234,Ishaan Ravel,bhardwajadah@yahoo.com,Not Disclosed,24,Jaipur,Widowed,2,2020-08-16,29,25985.53,20,4,5,4,454,13,Champions,18-25
+CUST10235,Ranbir Gokhale,mahika42@yahoo.com,Not Disclosed,25,Ahmedabad,Divorced,0,2024-07-08,15,18960.97,62,2,1,2,212,5,Others,18-25
+CUST10236,Divit Issac,vivaankar@gmail.com,Not Disclosed,72,Mumbai,Married,2,2021-03-07,25,25533.07,33,3,4,4,344,11,Loyal Customers,56-75
+CUST10237,Rasha Dara,dhanushshanker@bahl.net,Male,73,Kolkata,Single,2,2024-02-12,26,23003.62,4,5,4,3,543,12,Loyal Customers,56-75
+CUST10238,Rati Gade,aissac@majumdar-sengupta.net,Female,61,Jaipur,Widowed,3,2022-07-31,23,18026.81,25,3,3,1,331,7,Others,56-75
+CUST10239,Ivan Rajagopalan,trivedisamaira@yahoo.com,Male,56,Pune,Single,0,2024-02-09,25,24657.65,41,3,4,4,344,11,Loyal Customers,56-75
+CUST10240,Advika Dani,kanttara@yahoo.com,Not Disclosed,75,Hyderabad,Married,1,2024-01-26,26,31716.04,30,3,4,5,345,12,Loyal Customers,56-75
+CUST10241,Himmat Kant,jiya52@korpal.org,Female,65,Jaipur,Divorced,3,2021-05-28,24,23078.56,1,5,3,3,533,11,Potential Loyalists,56-75
+CUST10242,Ahana  Sagar,yakshitkaul@dugar.com,Not Disclosed,75,Jaipur,Married,2,2021-07-27,22,22193.59,15,4,2,3,423,9,Potential Loyalists,56-75
+CUST10243,Hansh Chana,ishitasastry@yahoo.com,Not Disclosed,39,Pune,Single,0,2021-04-18,22,20192.31,235,1,2,2,122,5,Lost,26-40
+CUST10244,Diya Majumdar,elakshirandhawa@hotmail.com,Not Disclosed,60,Chennai,Divorced,0,2022-07-26,25,25126.35,6,5,4,4,544,13,Champions,56-75
+CUST10245,Raunak Samra,talwarshlok@kala.net,Not Disclosed,46,Ahmedabad,Single,0,2021-11-20,25,24918.34,76,2,4,4,244,10,Loyal Customers,41-55
+CUST10246,Miraya Wali,itandon@yahoo.com,Female,35,Hyderabad,Widowed,0,2023-09-13,17,18971.76,29,3,1,2,312,6,Others,26-40
+CUST10247,Baiju Basak,luthravidur@kapadia.com,Female,30,Kolkata,Single,1,2022-02-14,21,20336.21,11,5,2,2,522,9,Potential Loyalists,26-40
+CUST10248,Elakshi Varkey,kiarakar@hayer-dhillon.com,Not Disclosed,50,Bangalore,Widowed,0,2022-08-05,29,28416.74,56,2,5,5,255,12,Loyal Customers,41-55
+CUST10249,Kismat Deshpande,mallbiju@bali.info,Female,62,Ahmedabad,Divorced,1,2023-11-16,34,36299.34,10,5,5,5,555,15,Champions,56-75
+CUST10250,Ahana  Ganesh,vbala@dewan-jayaraman.info,Female,41,Lucknow,Widowed,0,2024-03-10,16,18388.43,55,2,1,2,212,5,Others,41-55
+CUST10251,Ivan Iyer,jkrishnan@yahoo.com,Male,56,Bangalore,Widowed,1,2021-12-25,26,24794.8,34,3,4,4,344,11,Loyal Customers,56-75
+CUST10252,Hiran Ramaswamy,vedikatak@wali.com,Male,50,Chennai,Married,2,2021-03-12,23,20494.03,93,1,3,2,132,6,At Risk,41-55
+CUST10253,Aarna Bal,umangmammen@yahoo.com,Male,38,Lucknow,Widowed,1,2021-01-05,21,18394.41,75,2,2,2,222,6,Others,26-40
+CUST10254,Vivaan Amble,csehgal@yahoo.com,Male,26,Bangalore,Divorced,0,2024-07-24,22,19834.68,9,5,2,2,522,9,Potential Loyalists,26-40
+CUST10255,Nayantara Mannan,suhana42@gmail.com,Not Disclosed,52,Mumbai,Married,2,2023-09-22,17,15826.8,67,2,1,1,211,4,Others,41-55
+CUST10256,Alia Bose,luthragatik@hotmail.com,Male,54,Hyderabad,Divorced,1,2022-08-28,20,15676.9,108,1,2,1,121,4,Lost,41-55
+CUST10257,Bhamini Sandhu,jhanvi97@yahoo.com,Male,67,Mumbai,Divorced,2,2021-12-05,27,25727.93,19,4,4,4,444,12,Champions,56-75
+CUST10258,Heer Chopra,heerchaudhry@das.com,Male,23,Hyderabad,Divorced,2,2022-08-20,28,27262.46,1,5,5,4,554,14,Champions,18-25
+CUST10259,Shalv Kadakia,taran59@wadhwa.biz,Female,35,Lucknow,Widowed,0,2024-06-04,26,29175.21,7,5,4,5,545,14,Champions,26-40
+CUST10260,Mamooty Dugar,xsami@gmail.com,Female,40,Bangalore,Single,0,2021-06-18,21,25294.31,13,4,2,4,424,10,Potential Loyalists,26-40
+CUST10261,Nehmat Yohannan,mehulbali@hotmail.com,Male,61,Lucknow,Single,1,2020-08-11,13,14372.08,171,1,1,1,111,3,Lost,56-75
+CUST10262,Lagan Savant,kallaaarush@yahoo.com,Male,64,Delhi,Divorced,1,2021-12-08,23,17247.75,37,3,3,1,331,7,Others,56-75
+CUST10263,Indrans Bhalla,hridaan66@madan-viswanathan.net,Female,51,Mumbai,Divorced,0,2020-12-20,30,31098.39,26,3,5,5,355,13,Loyal Customers,41-55
+CUST10264,Kartik Buch,hunarbhasin@master-lal.com,Male,43,Chennai,Married,0,2021-10-02,25,21797.74,19,4,4,3,443,11,Loyal Customers,41-55
+CUST10265,Shamik Raman,akarshgola@gmail.com,Female,35,Mumbai,Divorced,4,2022-05-29,26,31026.35,15,4,4,5,445,13,Champions,26-40
+CUST10266,Rania Kothari,sachdevdhruv@gmail.com,Male,40,Bangalore,Divorced,1,2021-07-15,12,15172.89,11,5,1,1,511,7,Others,26-40
+CUST10267,Jivika Bora,rhea24@ghosh.info,Not Disclosed,54,Lucknow,Widowed,1,2022-11-03,24,22989.25,126,1,3,3,133,7,At Risk,41-55
+CUST10268,Kiaan Sem,prishasur@sen.com,Not Disclosed,43,Ahmedabad,Married,2,2020-09-13,26,24084.6,76,2,4,3,243,9,Loyal Customers,41-55
+CUST10269,Ela Chandra,talwarzaina@verma.com,Not Disclosed,26,Mumbai,Single,0,2020-10-02,28,27376.14,29,3,5,4,354,12,Loyal Customers,26-40
+CUST10270,Saanvi Mani,hridaan65@hotmail.com,Male,75,Kolkata,Divorced,1,2021-01-07,25,23137.39,58,2,4,3,243,9,Loyal Customers,56-75
+CUST10271,Zain Kamdar,kiaanbali@gmail.com,Female,52,Ahmedabad,Divorced,1,2022-01-21,23,19122.53,111,1,3,2,132,6,At Risk,41-55
+CUST10272,Akarsh Dara,nsrinivasan@yahoo.com,Female,63,Delhi,Divorced,0,2021-08-02,17,18281.28,70,2,1,2,212,5,Others,56-75
+CUST10273,Baiju Chadha,kalevedika@johal-bhatti.com,Not Disclosed,41,Jaipur,Single,2,2022-12-27,25,20051.49,136,1,4,2,142,7,At Risk,41-55
+CUST10274,Zeeshan Sood,kulkarniamani@gmail.com,Female,61,Bangalore,Married,0,2023-07-13,24,26545.71,84,1,3,4,134,8,At Risk,56-75
+CUST10275,Keya Balan,trivedinirvaan@hotmail.com,Not Disclosed,27,Hyderabad,Widowed,2,2023-07-03,23,25884.08,22,4,3,4,434,11,Potential Loyalists,26-40
+CUST10276,Adira Borde,hansh24@keer.com,Female,41,Ahmedabad,Married,0,2023-04-18,17,16685.07,14,4,1,1,411,6,Others,41-55
+CUST10277,Suhana Sunder,keerinaaya@hotmail.com,Female,71,Pune,Widowed,0,2022-08-18,15,15207.33,24,4,1,1,411,6,Others,56-75
+CUST10278,Gokul Luthra,hdara@yahoo.com,Not Disclosed,27,Ahmedabad,Divorced,2,2022-09-15,10,9333.33,18,4,1,1,411,6,Others,26-40
+CUST10279,Advika Bhardwaj,kiararamaswamy@goyal.com,Not Disclosed,56,Mumbai,Single,3,2022-08-09,25,22648.98,33,3,4,3,343,10,Loyal Customers,56-75
+CUST10280,Faiyaz Sant,kundaadah@bath.info,Not Disclosed,26,Kolkata,Single,1,2021-01-09,13,17175.13,20,4,1,1,411,6,Others,26-40
+CUST10281,Kaira Kala,cratti@hotmail.com,Female,56,Kolkata,Divorced,3,2023-03-05,15,15444.86,41,3,1,1,311,5,Others,56-75
+CUST10282,Raghav Rao,rchoudhary@yahoo.com,Female,43,Lucknow,Widowed,0,2023-02-08,23,24158.98,10,5,3,3,533,11,Potential Loyalists,41-55
+CUST10283,Ahana  Loke,drishya27@divan-master.org,Female,67,Mumbai,Single,2,2023-11-14,15,17883.73,78,1,1,1,111,3,Lost,56-75
+CUST10284,Diya Sahni,jsani@hotmail.com,Male,55,Bangalore,Divorced,1,2021-05-08,25,25132.89,94,1,4,4,144,9,At Risk,41-55
+CUST10285,Suhana Rau,advik12@tara-warrior.com,Not Disclosed,59,Chennai,Widowed,2,2022-04-08,25,30398.51,12,4,4,5,445,13,Champions,56-75
+CUST10286,Pranay Uppal,hiran18@gmail.com,Male,69,Lucknow,Married,0,2024-02-03,24,20066.02,9,5,3,2,532,10,Potential Loyalists,56-75
+CUST10287,Alia Keer,gokul08@gmail.com,Female,73,Bangalore,Single,2,2022-07-06,28,29505.89,30,3,5,5,355,13,Loyal Customers,56-75
+CUST10288,Misha Tailor,adhar@deol.com,Not Disclosed,38,Kolkata,Divorced,0,2023-11-06,22,19385.53,41,3,2,2,322,7,Others,26-40
+CUST10289,Faiyaz Bawa,nbath@yahoo.com,Not Disclosed,75,Mumbai,Widowed,1,2022-12-24,21,18164.57,34,3,2,2,322,7,Others,56-75
+CUST10290,Khushi Vohra,jayanbala@bhardwaj.com,Female,36,Chennai,Widowed,2,2022-10-29,33,32842.08,8,5,5,5,555,15,Champions,26-40
+CUST10291,Suhana Srinivasan,hazelborde@verma.com,Male,58,Lucknow,Married,0,2022-12-08,18,20962.68,43,2,1,2,212,5,Others,56-75
+CUST10292,Prisha Trivedi,mannat24@hotmail.com,Not Disclosed,25,Jaipur,Married,1,2022-09-19,23,25271.47,72,2,3,4,234,9,At Risk,18-25
+CUST10293,Darshit Varty,apteadah@hotmail.com,Not Disclosed,49,Chennai,Single,4,2024-01-11,18,16185.49,11,5,1,1,511,7,Others,41-55
+CUST10294,Aarna Kamdar,lakshitsodhi@badal.biz,Male,48,Hyderabad,Widowed,2,2021-10-10,17,14302.2,76,2,1,1,211,4,Others,41-55
+CUST10295,Sumer Goel,vritikachowdhury@tailor.com,Male,43,Hyderabad,Single,0,2024-03-08,23,20208.21,32,3,3,2,332,8,Others,41-55
+CUST10296,Samarth Talwar,onkarbrahmbhatt@walla.biz,Female,60,Hyderabad,Widowed,2,2020-11-10,19,17165.6,125,1,1,1,111,3,Lost,56-75
+CUST10297,Piya Setty,qdugal@dhingra.com,Female,49,Hyderabad,Widowed,1,2021-01-11,18,14440.26,36,3,1,1,311,5,Others,41-55
+CUST10298,Nitara Badal,bloyal@gmail.com,Not Disclosed,25,Lucknow,Widowed,3,2023-07-05,29,26857.73,9,5,5,4,554,14,Champions,18-25
+CUST10299,Neelofar Bawa,hchaudhry@yahoo.com,Male,27,Mumbai,Widowed,1,2021-07-23,20,23217.47,91,1,2,3,123,6,Others,26-40
+CUST10300,Nirvaan Korpal,charvigola@rout.org,Male,59,Delhi,Married,1,2020-12-28,22,18116.19,183,1,2,1,121,4,Lost,56-75
+CUST10301,Ishita Kade,jvig@bhatt-balasubramanian.com,Female,60,Jaipur,Divorced,3,2022-06-01,25,30995.96,29,3,4,5,345,12,Loyal Customers,56-75
+CUST10302,Navya Batta,anvi96@kumar-thakkar.com,Male,51,Delhi,Divorced,0,2022-03-24,20,19644.81,68,2,2,2,222,6,Others,41-55
+CUST10303,Jhanvi Saxena,mandnitara@hotmail.com,Female,69,Hyderabad,Widowed,4,2021-12-17,15,16470.4,21,4,1,1,411,6,Others,56-75
+CUST10304,Trisha Goyal,suhana14@gmail.com,Not Disclosed,69,Hyderabad,Widowed,3,2024-06-12,20,18496.13,2,5,2,2,522,9,Potential Loyalists,56-75
+CUST10305,Yuvraj  Sastry,khatrikeya@hotmail.com,Not Disclosed,29,Chennai,Married,0,2023-12-28,22,20016.68,1,5,2,2,522,9,Potential Loyalists,26-40
+CUST10306,Ayesha Suresh,guhazaina@jha.com,Not Disclosed,53,Bangalore,Married,1,2021-02-15,17,14432.63,10,5,1,1,511,7,Others,41-55
+CUST10307,Amani Barman,ghosetiya@gmail.com,Male,50,Hyderabad,Widowed,0,2021-08-21,32,31478.9,50,2,5,5,255,12,Loyal Customers,41-55
+CUST10308,Azad Master,ryan18@yahoo.com,Male,51,Hyderabad,Single,0,2020-11-12,24,26316.02,8,5,3,4,534,12,Potential Loyalists,41-55
+CUST10309,Shaan Varty,eshani35@dada.com,Female,25,Lucknow,Single,1,2023-03-20,24,23864.97,4,5,3,3,533,11,Potential Loyalists,18-25
+CUST10310,Heer Edwin,sahaanya@yahoo.com,Not Disclosed,24,Pune,Single,4,2021-11-23,16,14499.86,40,3,1,1,311,5,Others,18-25
+CUST10311,Hunar Dara,dayalyakshit@biswas.net,Male,67,Mumbai,Single,4,2024-04-15,25,25459.65,45,2,4,4,244,10,Loyal Customers,56-75
+CUST10312,Saksham Hans,armaankapoor@iyer.com,Female,47,Ahmedabad,Widowed,0,2024-06-18,28,35451.32,21,4,5,5,455,14,Champions,41-55
+CUST10313,Saira Ray,fganguly@gmail.com,Male,53,Chennai,Widowed,4,2023-11-10,21,23931.46,8,5,2,3,523,10,Potential Loyalists,41-55
+CUST10314,Fateh Lala,mahluwalia@gmail.com,Female,53,Bangalore,Widowed,2,2020-11-15,15,18672.7,54,2,1,2,212,5,Others,41-55
+CUST10315,Hrishita Bhakta,dararyan@lad.com,Male,49,Ahmedabad,Divorced,3,2022-07-10,17,15115.08,4,5,1,1,511,7,Others,41-55
+CUST10316,Prerak Ghosh,badal00@hotmail.com,Female,54,Ahmedabad,Married,2,2024-06-09,22,18596.31,8,5,2,2,522,9,Potential Loyalists,41-55
+CUST10317,Arnav Chauhan,alisha41@samra.com,Not Disclosed,23,Chennai,Divorced,3,2023-11-24,16,16497.14,108,1,1,1,111,3,Lost,18-25
+CUST10318,Myra Zachariah,kannansamiha@mammen.info,Female,34,Ahmedabad,Divorced,1,2020-09-13,29,27981.69,36,3,5,5,355,13,Loyal Customers,26-40
+CUST10319,Mamooty Biswas,viswanathanhiran@mani-basak.net,Not Disclosed,47,Mumbai,Married,4,2021-04-23,21,21905.18,152,1,2,3,123,6,Others,41-55
+CUST10320,Kartik Issac,sumer48@vohra-jaggi.net,Female,32,Hyderabad,Single,2,2022-11-13,29,31877.22,2,5,5,5,555,15,Champions,26-40
+CUST10321,Ranbir Basu,zmanda@yohannan.com,Not Disclosed,57,Hyderabad,Widowed,2,2022-10-28,22,22256.43,126,1,2,3,123,6,Others,56-75
+CUST10322,Ela Bal,madhupdutta@yahoo.com,Male,54,Bangalore,Widowed,1,2022-10-23,17,18342.27,33,3,1,2,312,6,Others,41-55
+CUST10323,Samiha Tiwari,surprisha@gmail.com,Male,23,Delhi,Married,2,2020-09-30,25,25091.57,34,3,4,4,344,11,Loyal Customers,18-25
+CUST10324,Inaaya  Hayer,choprakartik@yahoo.com,Male,19,Kolkata,Widowed,1,2021-02-17,22,15207.19,248,1,2,1,121,4,Lost,18-25
+CUST10325,Rohan Lad,kanav88@loke.com,Male,55,Lucknow,Married,2,2023-07-31,25,25205.83,6,5,4,4,544,13,Champions,41-55
+CUST10326,Anvi Butala,swalia@borra.com,Not Disclosed,22,Hyderabad,Widowed,0,2020-12-12,25,29754.95,23,4,4,5,445,13,Champions,18-25
+CUST10327,Anika Chahal,qtak@venkatesh.biz,Male,60,Kolkata,Divorced,2,2023-08-03,23,20183.58,39,3,3,2,332,8,Others,56-75
+CUST10328,Chirag Bhatt,gkoshy@hotmail.com,Male,32,Ahmedabad,Married,1,2024-04-14,22,18712.44,38,3,2,2,322,7,Others,26-40
+CUST10329,Keya Dash,yuvaan56@hotmail.com,Not Disclosed,36,Delhi,Divorced,0,2022-02-20,31,29564.45,7,5,5,5,555,15,Champions,26-40
+CUST10330,Miraya Verma,piyavig@rau.com,Female,19,Ahmedabad,Single,2,2021-07-19,23,18284.31,98,1,3,2,132,6,At Risk,18-25
+CUST10331,Khushi Koshy,hyohannan@sabharwal.info,Female,34,Lucknow,Single,0,2020-09-07,29,26956.12,39,3,5,4,354,12,Loyal Customers,26-40
+CUST10332,Shamik Sandhu,khushi89@bhattacharyya-mangal.com,Female,28,Bangalore,Single,0,2022-01-25,24,19041.32,103,1,3,2,132,6,At Risk,26-40
+CUST10333,Saanvi Kant,yshere@krishna.com,Female,58,Lucknow,Married,2,2022-05-27,17,16183.95,48,2,1,1,211,4,Others,56-75
+CUST10334,Anay Mandal,mishti82@din.com,Not Disclosed,50,Kolkata,Single,3,2021-10-17,21,24120.74,7,5,2,3,523,10,Potential Loyalists,41-55
+CUST10335,Umang Iyengar,qsalvi@gmail.com,Not Disclosed,31,Kolkata,Married,2,2021-04-19,23,22535.25,151,1,3,3,133,7,At Risk,26-40
+CUST10336,Jivika Barman,andraranbir@desai.com,Not Disclosed,34,Mumbai,Single,2,2022-12-20,25,23750.21,47,2,4,3,243,9,Loyal Customers,26-40
+CUST10337,Miraya Sekhon,karanshlok@gmail.com,Not Disclosed,42,Pune,Married,0,2022-11-11,17,13154.14,34,3,1,1,311,5,Others,41-55
+CUST10338,Shray Shah,kannandrishya@hegde.com,Not Disclosed,28,Jaipur,Married,3,2024-03-06,24,27838.98,20,4,3,5,435,12,Potential Loyalists,26-40
+CUST10339,Vivaan Bahri,aarush78@lall.biz,Female,67,Kolkata,Widowed,0,2021-07-24,28,28088.33,31,3,5,5,355,13,Loyal Customers,56-75
+CUST10340,Pari Lad,arnavramakrishnan@hotmail.com,Male,60,Bangalore,Married,1,2021-07-09,18,18865.08,69,2,1,2,212,5,Others,56-75
+CUST10341,Yakshit Kumer,ahana-59@gmail.com,Female,66,Mumbai,Widowed,0,2022-03-07,26,26182.71,52,2,4,4,244,10,Loyal Customers,56-75
+CUST10342,Sana Shere,adahbuch@hotmail.com,Not Disclosed,52,Chennai,Married,0,2020-11-27,24,29582.62,30,3,3,5,335,11,Big Spenders,41-55
+CUST10343,Priyansh Jhaveri,shray76@hotmail.com,Not Disclosed,65,Mumbai,Widowed,2,2022-09-27,14,11823.91,41,3,1,1,311,5,Others,56-75
+CUST10344,Nakul Gola,akarsh14@vora.com,Male,29,Lucknow,Married,2,2022-03-05,23,27523.82,48,2,3,4,234,9,At Risk,26-40
+CUST10345,Ayesha Anand,obhakta@bhalla.com,Female,51,Chennai,Married,0,2023-11-07,28,28009.44,8,5,5,5,555,15,Champions,41-55
+CUST10346,Divit Kaur,balakrishnanpurab@gmail.com,Not Disclosed,74,Lucknow,Single,1,2021-04-23,15,16081.25,28,3,1,1,311,5,Others,56-75
+CUST10347,Seher Rege,kimaya71@yogi-dutta.biz,Male,47,Mumbai,Married,3,2022-10-29,27,27264.44,3,5,4,4,544,13,Champions,41-55
+CUST10348,Riaan Barman,wmand@kale-savant.biz,Female,48,Mumbai,Single,4,2024-07-22,23,21882.21,6,5,3,3,533,11,Potential Loyalists,41-55
+CUST10349,Kabir Borra,sumer61@rajagopalan.org,Not Disclosed,43,Delhi,Widowed,2,2023-01-27,17,19554.46,187,1,1,2,112,4,Lost,41-55
+CUST10350,Hunar Singhal,anvisarraf@gola.net,Not Disclosed,59,Ahmedabad,Widowed,0,2024-05-31,13,12931.73,3,5,1,1,511,7,Others,56-75
+CUST10351,Trisha Chaudry,siyabiswas@hotmail.com,Female,48,Mumbai,Widowed,0,2024-06-14,25,24787.75,28,3,4,4,344,11,Loyal Customers,41-55
+CUST10352,Ayesha Gill,aroratushar@brahmbhatt.biz,Female,55,Chennai,Married,1,2022-04-11,31,32522.82,96,1,5,5,155,11,At Risk,41-55
+CUST10353,Aaryahi Raju,vyogi@gmail.com,Not Disclosed,72,Ahmedabad,Single,3,2022-06-18,23,31410.55,53,2,3,5,235,10,At Risk,56-75
+CUST10354,Urvi Boase,divijagrawal@gmail.com,Female,44,Kolkata,Single,1,2023-02-03,23,24639.65,33,3,3,4,334,10,Big Spenders,41-55
+CUST10355,Ranbir Chatterjee,isaxena@hotmail.com,Male,20,Lucknow,Single,0,2020-09-04,28,26167.15,77,2,5,4,254,11,Loyal Customers,18-25
+CUST10356,Ivana Handa,pkata@seth.com,Female,39,Chennai,Single,2,2021-09-23,22,18417.12,14,4,2,2,422,8,Potential Loyalists,26-40
+CUST10357,Mohanlal Sastry,dhillonshray@hotmail.com,Not Disclosed,22,Pune,Single,2,2021-02-22,25,26103.07,45,2,4,4,244,10,Loyal Customers,18-25
+CUST10358,Rania Rao,keya08@yahoo.com,Female,39,Jaipur,Single,3,2024-04-01,25,24876.32,50,2,4,4,244,10,Loyal Customers,26-40
+CUST10359,Rania Sibal,rvarma@sachdev.biz,Female,41,Hyderabad,Married,3,2024-06-26,20,17738.94,20,4,2,1,421,7,Potential Loyalists,41-55
+CUST10360,Jivika Wadhwa,somanivana@jayaraman.com,Male,55,Delhi,Widowed,1,2023-09-14,23,23409.42,35,3,3,3,333,9,Others,41-55
+CUST10361,Hridaan Swamy,ptata@gmail.com,Not Disclosed,44,Chennai,Divorced,3,2022-04-18,28,28268.23,95,1,5,5,155,11,At Risk,41-55
+CUST10362,Samaira Din,soodvihaan@hotmail.com,Not Disclosed,41,Mumbai,Single,2,2023-12-05,22,26819.54,48,2,2,4,224,8,Others,41-55
+CUST10363,Hunar Edwin,khegde@yogi.net,Male,70,Ahmedabad,Widowed,1,2024-07-28,16,17746.75,44,2,1,1,211,4,Others,56-75
+CUST10364,Lavanya Raja,vihaan70@hotmail.com,Not Disclosed,68,Lucknow,Single,0,2024-05-18,21,18791.39,8,5,2,2,522,9,Potential Loyalists,56-75
+CUST10365,Indranil Upadhyay,hdevan@yahoo.com,Male,75,Ahmedabad,Widowed,0,2023-09-20,26,28124.5,6,5,4,5,545,14,Champions,56-75
+CUST10366,Oorja Sunder,dborra@srinivas.com,Female,53,Ahmedabad,Married,0,2020-08-11,27,20667.09,36,3,4,2,342,9,Loyal Customers,41-55
+CUST10367,Emir Tandon,mannnirvi@bains.biz,Female,64,Pune,Single,2,2021-07-13,22,29118.91,71,2,2,5,225,9,Others,56-75
+CUST10368,Farhan Bakshi,indranilloyal@hotmail.com,Female,68,Hyderabad,Single,1,2021-03-13,24,24060.63,55,2,3,3,233,8,At Risk,56-75
+CUST10369,Sumer Thakkar,shaanlanka@gmail.com,Female,36,Jaipur,Married,0,2022-08-28,22,20250.28,71,2,2,2,222,6,Others,26-40
+CUST10370,Abram Swamy,kardhruv@gmail.com,Female,69,Mumbai,Single,4,2024-07-13,26,20439.83,10,5,4,2,542,11,Loyal Customers,56-75
+CUST10371,Seher Dey,amira61@hotmail.com,Female,65,Bangalore,Single,2,2024-04-12,28,23626.18,6,5,5,3,553,13,Loyal Customers,56-75
+CUST10372,Nayantara Salvi,goswamirhea@batta-kale.com,Not Disclosed,60,Jaipur,Widowed,0,2021-07-11,23,23762.14,125,1,3,3,133,7,At Risk,56-75
+CUST10373,Umang Date,miraya28@rana.com,Male,32,Delhi,Married,4,2021-09-28,33,35231.82,66,2,5,5,255,12,Loyal Customers,26-40
+CUST10374,Taimur Rege,vsami@yogi-ratta.info,Not Disclosed,25,Ahmedabad,Widowed,0,2023-08-02,20,24714.77,23,4,2,4,424,10,Potential Loyalists,18-25
+CUST10375,Baiju Lalla,kiaan33@hotmail.com,Male,41,Pune,Divorced,3,2021-01-18,23,24832.72,104,1,3,4,134,8,At Risk,41-55
+CUST10376,Shray Dave,gsom@kala.com,Not Disclosed,64,Chennai,Married,3,2021-08-09,25,27013.37,174,1,4,4,144,9,At Risk,56-75
+CUST10377,Divyansh Choudhary,jjain@sama.net,Not Disclosed,18,Mumbai,Widowed,0,2022-10-09,24,23338.16,28,3,3,3,333,9,Others,18-25
+CUST10378,Ishaan Chokshi,renee55@hotmail.com,Female,75,Jaipur,Single,0,2023-05-30,22,16664.32,14,4,2,1,421,7,Potential Loyalists,56-75
+CUST10379,Aniruddh Choudhry,xyohannan@hotmail.com,Male,51,Bangalore,Single,3,2021-08-24,18,20526.54,19,4,1,2,412,7,Others,41-55
+CUST10380,Shlok Anand,pranayrout@bansal.com,Male,31,Pune,Divorced,0,2022-11-08,31,32543.13,117,1,5,5,155,11,At Risk,26-40
+CUST10381,Suhana Talwar,agatevihaan@mangat-gala.biz,Not Disclosed,41,Chennai,Widowed,3,2023-07-03,29,27119.18,5,5,5,4,554,14,Champions,41-55
+CUST10382,Yuvaan Shroff,mannat16@gmail.com,Male,30,Lucknow,Married,0,2022-01-12,19,22476.77,112,1,1,3,113,5,Others,26-40
+CUST10383,Shray Som,berakimaya@hotmail.com,Not Disclosed,37,Lucknow,Widowed,2,2023-03-07,31,23207.57,33,3,5,3,353,11,Loyal Customers,26-40
+CUST10384,Misha Shroff,svala@iyengar-rastogi.com,Female,19,Pune,Single,3,2020-10-20,21,27666.87,14,4,2,4,424,10,Potential Loyalists,18-25
+CUST10385,Indrans Setty,zsampath@bawa-jayaraman.com,Not Disclosed,58,Lucknow,Widowed,2,2020-11-11,27,22158.34,99,1,4,3,143,8,At Risk,56-75
+CUST10386,Madhav Sagar,vasarohan@yahoo.com,Not Disclosed,39,Chennai,Single,2,2024-05-28,30,27051.63,1,5,5,4,554,14,Champions,26-40
+CUST10387,Ojas Tata,bbhavsar@yahoo.com,Male,62,Jaipur,Widowed,4,2023-12-05,23,26692.97,6,5,3,4,534,12,Potential Loyalists,56-75
+CUST10388,Lakshay Dewan,damini94@doctor-deo.com,Not Disclosed,54,Jaipur,Widowed,1,2022-10-16,28,32326.49,22,4,5,5,455,14,Champions,41-55
+CUST10389,Yasmin Wason,pranayhari@hotmail.com,Not Disclosed,54,Pune,Widowed,0,2021-10-22,28,24616.37,179,1,5,4,154,10,At Risk,41-55
+CUST10390,Saira Chad,batrakeya@gmail.com,Female,61,Jaipur,Divorced,1,2022-06-15,22,16754.84,82,1,2,1,121,4,Lost,56-75
+CUST10391,Baiju Lal,johalyashvi@gmail.com,Female,56,Jaipur,Divorced,0,2024-07-13,18,18750.09,45,2,1,2,212,5,Others,56-75
+CUST10392,Hansh Ahluwalia,mishagoel@hotmail.com,Male,56,Mumbai,Widowed,1,2023-03-15,26,24657.03,12,4,4,4,444,12,Champions,56-75
+CUST10393,Elakshi Barman,advik70@walla.com,Female,32,Jaipur,Widowed,0,2022-06-04,26,24115.67,5,5,4,3,543,12,Loyal Customers,26-40
+CUST10394,Vritika Kala,azadbahl@yahoo.com,Female,39,Bangalore,Widowed,3,2023-12-30,28,26865.66,34,3,5,4,354,12,Loyal Customers,26-40
+CUST10395,Vaibhav Dhawan,contractorshamik@yahoo.com,Male,59,Delhi,Divorced,3,2022-03-27,27,28101.46,53,2,4,5,245,11,Loyal Customers,56-75
+CUST10396,Kismat Chaudry,yashvi62@kuruvilla.com,Male,34,Jaipur,Single,1,2023-01-28,14,14578.1,50,2,1,1,211,4,Others,26-40
+CUST10397,Parinaaz Hora,vanya04@de.com,Male,38,Chennai,Divorced,1,2023-12-27,26,26216.31,83,1,4,4,144,9,At Risk,26-40
+CUST10398,Tanya Kapur,divyansh40@yahoo.com,Male,31,Delhi,Divorced,0,2023-03-17,31,29351.97,4,5,5,5,555,15,Champions,26-40
+CUST10399,Ira Chawla,samrayakshit@ahluwalia.com,Not Disclosed,22,Bangalore,Divorced,4,2021-04-27,23,15190.41,144,1,3,1,131,5,At Risk,18-25
+CUST10400,Shlok Bava,kismatsarin@gmail.com,Not Disclosed,39,Hyderabad,Single,4,2020-08-02,24,20398.02,84,1,3,2,132,6,At Risk,26-40
+CUST10401,Vanya Sarna,choudharyyuvaan@hotmail.com,Not Disclosed,62,Bangalore,Divorced,1,2020-11-18,22,24080.4,51,2,2,3,223,7,Others,56-75
+CUST10402,Eva Johal,shankarvanya@sachdeva-johal.com,Female,44,Jaipur,Widowed,2,2020-08-25,27,26339.09,187,1,4,4,144,9,At Risk,41-55
+CUST10403,Divij Ramesh,nitya43@hotmail.com,Male,30,Kolkata,Married,2,2021-04-02,20,23504.26,39,3,2,3,323,8,Others,26-40
+CUST10404,Vidur Dasgupta,riya24@yahoo.com,Not Disclosed,33,Hyderabad,Married,2,2023-02-09,35,31433.0,18,4,5,5,455,14,Champions,26-40
+CUST10405,Damini Rege,heersahota@ben.com,Female,31,Lucknow,Married,2,2023-01-13,24,27028.29,43,2,3,4,234,9,At Risk,26-40
+CUST10406,Madhup Bumb,vidurdeep@cherian-ravi.com,Female,65,Chennai,Single,2,2021-04-17,23,21082.18,97,1,3,2,132,6,At Risk,56-75
+CUST10407,Tiya Babu,tkamdar@jain-sood.com,Not Disclosed,37,Pune,Widowed,0,2022-03-04,20,25355.18,34,3,2,4,324,9,Big Spenders,26-40
+CUST10408,Reyansh Dey,jranganathan@hotmail.com,Male,19,Chennai,Widowed,1,2023-03-15,26,22734.39,12,4,4,3,443,11,Loyal Customers,18-25
+CUST10409,Vidur Balasubramanian,dhanuk73@venkatesh-dube.com,Not Disclosed,49,Chennai,Single,1,2022-02-02,16,17380.76,29,3,1,1,311,5,Others,41-55
+CUST10410,Aarush Thakkar,btandon@yahoo.com,Female,69,Jaipur,Divorced,1,2021-09-19,18,15991.63,205,1,1,1,111,3,Lost,56-75
+CUST10411,Mahika Sem,seherkalita@yahoo.com,Female,66,Delhi,Widowed,0,2023-10-13,23,27754.78,43,2,3,4,234,9,At Risk,56-75
+CUST10412,Dhanush Seth,tejas96@halder.biz,Male,73,Lucknow,Divorced,1,2021-10-21,16,19488.42,17,4,1,2,412,7,Others,56-75
+CUST10413,Mahika Chaudhry,prishakhare@chadha-sankar.com,Male,21,Delhi,Married,0,2020-10-17,36,37479.39,134,1,5,5,155,11,At Risk,18-25
+CUST10414,Rania Ghose,xtailor@gmail.com,Male,74,Delhi,Married,0,2021-07-05,21,23287.03,119,1,2,3,123,6,Others,56-75
+CUST10415,Jivika Chanda,pihudash@bhasin.net,Male,45,Mumbai,Single,0,2022-03-08,23,18333.37,11,5,3,2,532,10,Potential Loyalists,41-55
+CUST10416,Umang Dhar,dugalnirvi@borah.com,Male,52,Chennai,Divorced,2,2020-08-18,35,28346.89,8,5,5,5,555,15,Champions,41-55
+CUST10417,Priyansh Singhal,yohannankartik@ramachandran.com,Not Disclosed,18,Jaipur,Married,1,2023-01-30,18,20034.13,20,4,1,2,412,7,Others,18-25
+CUST10418,Hrishita Vala,lavanyabalay@yahoo.com,Female,36,Lucknow,Divorced,3,2023-11-25,17,17236.89,117,1,1,1,111,3,Lost,26-40
+CUST10419,Devansh Sanghvi,kanavramaswamy@sarma.com,Male,31,Kolkata,Single,0,2021-08-10,17,20050.72,51,2,1,2,212,5,Others,26-40
+CUST10420,Dhanush Gokhale,nirvimander@yahoo.com,Not Disclosed,62,Pune,Single,1,2020-11-07,26,23912.59,30,3,4,3,343,10,Loyal Customers,56-75
+CUST10421,Gokul Malhotra,bshanker@choudhury-kapadia.net,Female,25,Mumbai,Married,1,2022-06-02,21,24908.09,3,5,2,4,524,11,Potential Loyalists,18-25
+CUST10422,Oorja Mander,sinhabadal@venkataraman-ranganathan.info,Male,66,Bangalore,Married,0,2022-03-29,24,23196.78,9,5,3,3,533,11,Potential Loyalists,56-75
+CUST10423,Kaira Grover,amirachaudhry@hotmail.com,Female,75,Delhi,Single,2,2021-04-05,22,25191.12,44,2,2,4,224,8,Others,56-75
+CUST10424,Kismat Chawla,raunakbera@basu.biz,Not Disclosed,27,Delhi,Widowed,0,2022-08-09,17,19527.69,19,4,1,2,412,7,Others,26-40
+CUST10425,Oorja Toor,dsekhon@yahoo.com,Male,65,Ahmedabad,Divorced,0,2022-10-02,16,19349.67,60,2,1,2,212,5,Others,56-75
+CUST10426,Sahil Shenoy,aaryahiahuja@yahoo.com,Male,46,Hyderabad,Married,2,2021-06-10,29,25563.51,43,2,5,4,254,11,Loyal Customers,41-55
+CUST10427,Nirvaan Sabharwal,dishanibal@halder.com,Male,21,Hyderabad,Single,2,2021-12-16,22,24153.42,96,1,2,3,123,6,Others,18-25
+CUST10428,Aradhya Gour,roykimaya@hotmail.com,Male,23,Hyderabad,Divorced,2,2022-10-06,17,20971.62,114,1,1,2,112,4,Lost,18-25
+CUST10429,Miraan Lad,upadhyayneysa@sabharwal.com,Not Disclosed,45,Hyderabad,Single,2,2022-06-06,24,28064.88,16,4,3,5,435,12,Potential Loyalists,41-55
+CUST10430,Advika Trivedi,jbora@krishnan-halder.com,Male,38,Chennai,Divorced,1,2024-03-05,27,29706.95,22,4,4,5,445,13,Champions,26-40
+CUST10431,Devansh Sarin,ngoswami@gmail.com,Not Disclosed,73,Lucknow,Widowed,3,2022-10-03,25,26226.87,55,2,4,4,244,10,Loyal Customers,56-75
+CUST10432,Madhup Khosla,miraanchaudhari@sama.com,Female,23,Kolkata,Married,2,2022-10-30,15,18556.52,1,5,1,2,512,8,Others,18-25
+CUST10433,Zaina Som,raunakbhatia@ahluwalia.org,Female,74,Chennai,Married,2,2024-07-11,30,23058.28,11,5,5,3,553,13,Loyal Customers,56-75
+CUST10434,Yashvi Lalla,fmadan@sen-boase.net,Male,33,Delhi,Widowed,3,2021-11-30,24,25160.51,9,5,3,4,534,12,Potential Loyalists,26-40
+CUST10435,Samar Sama,mshenoy@yahoo.com,Not Disclosed,37,Chennai,Divorced,1,2020-10-04,18,16235.18,46,2,1,1,211,4,Others,26-40
+CUST10436,Vihaan Goswami,lakshit95@tiwari-rattan.com,Female,40,Chennai,Widowed,4,2022-07-19,25,32200.6,82,1,4,5,145,10,At Risk,26-40
+CUST10437,Yashvi Upadhyay,rati24@hotmail.com,Not Disclosed,19,Chennai,Married,1,2020-12-23,24,25631.36,25,3,3,4,334,10,Big Spenders,18-25
+CUST10438,Shanaya Gala,arnavbal@gmail.com,Female,54,Bangalore,Married,0,2024-07-24,33,32246.83,24,4,5,5,455,14,Champions,41-55
+CUST10439,Kismat Kashyap,deolyasmin@hotmail.com,Not Disclosed,58,Bangalore,Married,0,2023-08-01,31,29537.18,16,4,5,5,455,14,Champions,56-75
+CUST10440,Chirag Sekhon,bhattacharyyasuhana@ghose-deshmukh.info,Not Disclosed,34,Hyderabad,Divorced,2,2022-10-23,25,26186.9,6,5,4,4,544,13,Champions,26-40
+CUST10441,Faiyaz Dua,manikyalad@hotmail.com,Male,35,Pune,Divorced,0,2020-09-27,26,28492.0,105,1,4,5,145,10,At Risk,26-40
+CUST10442,Aayush Agate,wsathe@wali.com,Male,53,Chennai,Widowed,3,2022-06-06,26,21343.66,113,1,4,2,142,7,At Risk,41-55
+CUST10443,Ivana Rout,yakshitboase@saran.com,Male,61,Chennai,Single,2,2023-02-12,18,19456.51,39,3,1,2,312,6,Others,56-75
+CUST10444,Mahika Wali,urvibadal@dewan.com,Female,52,Mumbai,Single,2,2021-02-15,22,18653.94,32,3,2,2,322,7,Others,41-55
+CUST10445,Rati Tiwari,suramani@kalita.com,Male,59,Chennai,Divorced,1,2024-05-25,23,29240.35,1,5,3,5,535,13,Potential Loyalists,56-75
+CUST10446,Vihaan Kala,sgill@yahoo.com,Female,72,Jaipur,Divorced,1,2023-06-27,28,21858.27,37,3,5,3,353,11,Loyal Customers,56-75
+CUST10447,Aayush Dugal,krishbiju@baral.info,Male,29,Kolkata,Single,4,2021-05-13,20,22560.22,22,4,2,3,423,9,Potential Loyalists,26-40
+CUST10448,Hansh Sawhney,lchoudhry@hotmail.com,Not Disclosed,63,Hyderabad,Single,0,2020-08-01,28,25991.5,3,5,5,4,554,14,Champions,56-75
+CUST10449,Samaira Chopra,walishalv@bassi-bhat.net,Female,38,Lucknow,Widowed,0,2021-10-01,23,18602.19,20,4,3,2,432,9,Potential Loyalists,26-40
+CUST10450,Shalv Sunder,kalekaira@yahoo.com,Male,32,Ahmedabad,Single,0,2021-07-22,22,22862.25,11,5,2,3,523,10,Potential Loyalists,26-40
+CUST10451,Jivin Ranganathan,kabir79@kari.com,Male,32,Chennai,Divorced,0,2024-05-15,25,27303.59,27,3,4,4,344,11,Loyal Customers,26-40
+CUST10452,Nitya Ravel,vihaan59@yahoo.com,Male,22,Ahmedabad,Widowed,3,2020-11-04,23,29971.16,41,3,3,5,335,11,Big Spenders,18-25
+CUST10453,Kanav Warrior,eshani75@hotmail.com,Female,55,Jaipur,Widowed,0,2022-05-28,16,12774.61,30,3,1,1,311,5,Others,41-55
+CUST10454,Shalv Agrawal,zain23@sastry-kumar.org,Female,30,Kolkata,Single,0,2021-01-30,19,19800.59,141,1,1,2,112,4,Lost,26-40
+CUST10455,Kavya Dubey,deolnavya@bhalla.net,Male,66,Bangalore,Married,2,2020-10-08,20,18971.83,115,1,2,2,122,5,Lost,56-75
+CUST10456,Anahita Kale,bhaminiswaminathan@krishnamurthy-dhingra.biz,Male,28,Pune,Divorced,0,2022-07-01,16,15241.98,31,3,1,1,311,5,Others,26-40
+CUST10457,Jivika Kamdar,aaryahikohli@rajagopal.com,Female,23,Lucknow,Married,2,2024-05-31,23,22527.05,43,2,3,3,233,8,At Risk,18-25
+CUST10458,Biju Sastry,advikghose@dar.net,Male,23,Pune,Married,2,2022-11-02,25,21081.51,6,5,4,2,542,11,Loyal Customers,18-25
+CUST10459,Ivana Johal,aaravchoudhary@lata.com,Male,54,Mumbai,Married,1,2022-10-24,28,28834.02,23,4,5,5,455,14,Champions,41-55
+CUST10460,Yasmin Arora,manikya55@biswas.biz,Female,53,Mumbai,Single,3,2024-03-25,15,12543.38,4,5,1,1,511,7,Others,41-55
+CUST10461,Ira Balasubramanian,settymyra@yahoo.com,Female,53,Chennai,Married,1,2022-02-01,24,23804.16,17,4,3,3,433,10,Potential Loyalists,41-55
+CUST10462,Pari Shanker,yashvi67@yahoo.com,Not Disclosed,38,Lucknow,Divorced,2,2021-11-24,26,24681.54,110,1,4,4,144,9,At Risk,26-40
+CUST10463,Keya Sankar,kaladevansh@bhatia.com,Not Disclosed,23,Pune,Divorced,1,2023-06-08,27,22830.17,52,2,4,3,243,9,Loyal Customers,18-25
+CUST10464,Devansh Cherian,ritvikdhar@yahoo.com,Male,34,Delhi,Divorced,0,2021-08-14,29,32103.72,34,3,5,5,355,13,Loyal Customers,26-40
+CUST10465,Rasha Kashyap,shaaniruddh@gmail.com,Male,38,Hyderabad,Divorced,0,2022-07-21,29,30303.12,84,1,5,5,155,11,At Risk,26-40
+CUST10466,Lagan Sem,pchanda@hotmail.com,Female,73,Ahmedabad,Widowed,1,2021-11-08,20,17344.29,67,2,2,1,221,5,Others,56-75
+CUST10467,Uthkarsh Uppal,nishithkoshy@gmail.com,Male,36,Bangalore,Divorced,0,2024-07-02,19,19161.75,55,2,1,2,212,5,Others,26-40
+CUST10468,Anika Koshy,rajagopalansaira@hotmail.com,Female,45,Lucknow,Married,0,2021-10-26,18,20915.6,13,4,1,2,412,7,Others,41-55
+CUST10469,Lakshit Sankaran,achokshi@gmail.com,Not Disclosed,64,Lucknow,Widowed,1,2023-06-04,23,21606.38,19,4,3,3,433,10,Potential Loyalists,56-75
+CUST10470,Tara Sarna,hgrover@gmail.com,Not Disclosed,34,Bangalore,Divorced,0,2023-09-04,32,34133.31,15,4,5,5,455,14,Champions,26-40
+CUST10471,Drishya Sawhney,manneurvi@sibal.net,Male,43,Chennai,Married,1,2023-12-23,18,18770.56,81,1,1,2,112,4,Lost,41-55
+CUST10472,Neysa Dubey,bbhavsar@hotmail.com,Female,27,Pune,Married,0,2024-05-24,17,13423.43,34,3,1,1,311,5,Others,26-40
+CUST10473,Oorja Sandal,xsawhney@gmail.com,Not Disclosed,33,Delhi,Single,0,2022-06-29,26,24677.95,74,2,4,4,244,10,Loyal Customers,26-40
+CUST10474,Lagan Sami,rtandon@hotmail.com,Not Disclosed,48,Lucknow,Widowed,2,2023-11-03,20,24243.05,98,1,2,3,123,6,Others,41-55
+CUST10475,Raunak Devi,bhaktashaan@yahoo.com,Not Disclosed,68,Bangalore,Widowed,1,2023-03-24,29,30735.6,15,4,5,5,455,14,Champions,56-75
+CUST10476,Ela Tara,nishith22@sathe-walia.com,Female,53,Jaipur,Widowed,0,2024-06-12,26,24745.04,2,5,4,4,544,13,Champions,41-55
+CUST10477,Pari Kala,himmatbanik@gmail.com,Not Disclosed,41,Mumbai,Divorced,2,2022-04-29,36,38015.78,42,3,5,5,355,13,Loyal Customers,41-55
+CUST10478,Lavanya Seth,riaanramakrishnan@yahoo.com,Female,33,Jaipur,Divorced,3,2021-04-11,22,22823.08,28,3,2,3,323,8,Others,26-40
+CUST10479,Raunak Borde,vdhaliwal@dora.net,Female,66,Chennai,Married,0,2021-09-18,28,25175.66,17,4,5,4,454,13,Champions,56-75
+CUST10480,Divit Wason,btandon@balakrishnan.com,Female,71,Mumbai,Divorced,1,2020-11-01,23,23622.42,52,2,3,3,233,8,At Risk,56-75
+CUST10481,Ryan Suresh,geraraunak@hotmail.com,Male,54,Pune,Widowed,0,2021-11-18,31,26353.94,58,2,5,4,254,11,Loyal Customers,41-55
+CUST10482,Prerak Shere,reyanshkumer@yahoo.com,Male,74,Lucknow,Single,1,2023-03-30,19,17982.43,11,5,1,1,511,7,Others,56-75
+CUST10483,Rasha Badami,veeredwin@thaman-suri.info,Male,50,Hyderabad,Widowed,4,2022-12-08,20,23208.07,9,5,2,3,523,10,Potential Loyalists,41-55
+CUST10484,Anay Shroff,magarnavya@hotmail.com,Male,38,Ahmedabad,Married,4,2021-04-15,14,12344.25,274,1,1,1,111,3,Lost,26-40
+CUST10485,Aaina Madan,swamymiraya@hotmail.com,Female,26,Bangalore,Divorced,0,2022-12-29,20,21361.2,62,2,2,3,223,7,Others,26-40
+CUST10486,Emir Bhatia,fbasu@goel.com,Not Disclosed,45,Pune,Widowed,1,2024-03-23,31,27366.99,36,3,5,4,354,12,Loyal Customers,41-55
+CUST10487,Anaya Vig,aayushbhatt@yahoo.com,Female,28,Jaipur,Divorced,1,2024-02-04,25,19988.83,5,5,4,2,542,11,Loyal Customers,26-40
+CUST10488,Adah Raval,jkara@divan.com,Male,36,Bangalore,Single,2,2022-07-30,28,23454.68,44,2,5,3,253,10,Loyal Customers,26-40
+CUST10489,Indrans Gill,karitaran@rajagopalan.com,Female,25,Kolkata,Widowed,2,2024-05-25,24,22598.11,12,4,3,3,433,10,Potential Loyalists,18-25
+CUST10490,Lagan Ramachandran,ishaangandhi@gmail.com,Not Disclosed,65,Bangalore,Widowed,1,2023-12-23,24,20227.77,50,2,3,2,232,7,At Risk,56-75
+CUST10491,Ivana Manne,dmandal@kapadia.net,Not Disclosed,46,Chennai,Married,0,2021-06-18,29,25702.49,109,1,5,4,154,10,At Risk,41-55
+CUST10492,Zoya Chahal,chahalryan@sachdev.com,Not Disclosed,24,Delhi,Widowed,0,2023-11-06,18,12918.77,7,5,1,1,511,7,Others,18-25
+CUST10493,Rania Dara,dharmajanzachariah@yahoo.com,Female,29,Pune,Widowed,1,2021-06-16,24,26996.29,11,5,3,4,534,12,Potential Loyalists,26-40
+CUST10494,Vihaan Ramaswamy,rkeer@yahoo.com,Not Disclosed,20,Lucknow,Married,3,2022-09-23,17,21793.38,108,1,1,3,113,5,Others,18-25
+CUST10495,Uthkarsh Badami,advikachopra@gmail.com,Not Disclosed,46,Pune,Widowed,0,2021-02-08,25,24676.8,29,3,4,4,344,11,Loyal Customers,41-55
+CUST10496,Ahana  Ratti,rhea32@rajagopalan-soman.org,Female,67,Bangalore,Divorced,0,2024-05-29,17,14000.5,10,5,1,1,511,7,Others,56-75
+CUST10497,Shalv Bose,qzacharia@bansal.com,Male,53,Mumbai,Single,4,2024-05-28,20,26715.21,3,5,2,4,524,11,Potential Loyalists,41-55
+CUST10498,Dhruv Vyas,biju36@sanghvi-dewan.com,Not Disclosed,32,Pune,Divorced,1,2023-05-29,28,24983.58,68,2,5,4,254,11,Loyal Customers,26-40
+CUST10499,Yuvraj  Baria,kakaralisha@yahoo.com,Not Disclosed,24,Kolkata,Single,2,2021-06-05,34,24403.17,39,3,5,4,354,12,Loyal Customers,18-25
+CUST10500,Aayush Zachariah,yuvraj-sinha@saxena.com,Female,44,Pune,Divorced,1,2022-09-17,20,19431.67,20,4,2,2,422,8,Potential Loyalists,41-55
+CUST10501,Amani Wali,rati94@dubey.info,Male,43,Jaipur,Widowed,3,2024-04-06,24,24102.59,8,5,3,3,533,11,Potential Loyalists,41-55
+CUST10502,Reyansh Buch,anay24@dada.org,Not Disclosed,65,Pune,Married,1,2020-10-18,13,16877.14,427,1,1,1,111,3,Lost,56-75
+CUST10503,Kartik Barad,aniruddh32@chahal.org,Female,26,Lucknow,Married,0,2022-09-05,27,32895.08,52,2,4,5,245,11,Loyal Customers,26-40
+CUST10504,Aarav Tandon,nehmat24@baria.com,Male,74,Pune,Married,0,2022-07-13,23,18183.96,54,2,3,2,232,7,At Risk,56-75
+CUST10505,Inaaya  Bir,rohanthaker@hotmail.com,Male,45,Mumbai,Widowed,0,2022-03-06,23,29488.33,37,3,3,5,335,11,Big Spenders,41-55
+CUST10506,Elakshi Bedi,oiyengar@aurora.info,Female,53,Chennai,Divorced,1,2021-02-01,23,22851.21,76,2,3,3,233,8,At Risk,41-55
+CUST10507,Ritvik Saran,lgour@gmail.com,Female,49,Pune,Divorced,2,2023-04-21,22,24291.75,68,2,2,3,223,7,Others,41-55
+CUST10508,Ela Shan,adahsarkar@chaudhary.info,Female,59,Lucknow,Widowed,1,2022-08-09,25,24280.63,96,1,4,3,143,8,At Risk,56-75
+CUST10509,Nirvaan Thakur,darshit03@gandhi-shan.biz,Female,29,Delhi,Widowed,0,2021-07-17,22,23895.11,60,2,2,3,223,7,Others,26-40
+CUST10510,Amira Wable,arnav34@gmail.com,Male,47,Delhi,Single,1,2022-06-27,30,44367.33,59,2,5,5,255,12,Loyal Customers,41-55
+CUST10511,Vedika Sidhu,shaanbehl@gmail.com,Female,70,Pune,Divorced,2,2024-02-02,26,27033.89,7,5,4,4,544,13,Champions,56-75
+CUST10512,Kiaan Sekhon,romiltandon@yahoo.com,Female,53,Lucknow,Widowed,1,2024-04-09,17,19954.23,46,2,1,2,212,5,Others,41-55
+CUST10513,Mehul Atwal,ryan21@ghosh.com,Not Disclosed,43,Jaipur,Married,0,2023-05-19,21,22078.86,9,5,2,3,523,10,Potential Loyalists,41-55
+CUST10514,Ayesha Kari,kismatgill@barman.com,Not Disclosed,30,Lucknow,Married,0,2023-07-13,18,16999.03,23,4,1,1,411,6,Others,26-40
+CUST10515,Hiran Shenoy,wraj@gmail.com,Female,75,Lucknow,Single,1,2021-05-31,20,18359.62,11,5,2,2,522,9,Potential Loyalists,56-75
+CUST10516,Zaina Varghese,rati55@yahoo.com,Male,40,Chennai,Divorced,2,2020-09-24,26,22987.87,53,2,4,3,243,9,Loyal Customers,26-40
+CUST10517,Farhan Hari,bhavin87@yahoo.com,Not Disclosed,73,Kolkata,Married,2,2024-04-29,29,33278.66,87,1,5,5,155,11,At Risk,56-75
+CUST10518,Samar Tiwari,jmannan@hotmail.com,Female,32,Chennai,Widowed,4,2020-10-18,23,24997.65,151,1,3,4,134,8,At Risk,26-40
+CUST10519,Diya Bail,kartik53@hotmail.com,Female,60,Bangalore,Single,1,2021-07-06,19,23211.21,235,1,1,3,113,5,Others,56-75
+CUST10520,Aaina Kade,divijdayal@gmail.com,Female,56,Lucknow,Married,0,2021-01-18,20,23725.59,32,3,2,3,323,8,Others,56-75
+CUST10521,Kaira Vohra,btara@bora.net,Not Disclosed,38,Kolkata,Married,2,2023-07-25,22,15914.19,4,5,2,1,521,8,Potential Loyalists,26-40
+CUST10522,Zain Badami,hvarma@hotmail.com,Female,24,Kolkata,Single,2,2021-03-01,28,25568.46,40,3,5,4,354,12,Loyal Customers,18-25
+CUST10523,Emir Sankaran,gkata@hotmail.com,Male,69,Kolkata,Married,0,2020-10-06,20,20184.81,202,1,2,2,122,5,Lost,56-75
+CUST10524,Zoya Verma,vasaprerak@hotmail.com,Not Disclosed,70,Bangalore,Divorced,0,2022-11-03,28,25484.43,59,2,5,4,254,11,Loyal Customers,56-75
+CUST10525,Pranay Gaba,inaaya-bala@dugar.com,Female,38,Jaipur,Divorced,3,2020-11-02,27,27808.66,11,5,4,4,544,13,Champions,26-40
+CUST10526,Shanaya Jhaveri,lalabhamini@balay.com,Male,30,Bangalore,Married,4,2021-04-09,25,29998.61,116,1,4,5,145,10,At Risk,26-40
+CUST10527,Yuvaan Ramesh,charvi81@hotmail.com,Male,27,Delhi,Widowed,1,2023-11-25,27,21700.69,15,4,4,3,443,11,Loyal Customers,26-40
+CUST10528,Mohanlal Basu,anvi82@sarna.biz,Male,45,Bangalore,Divorced,2,2021-02-23,24,24042.98,48,2,3,3,233,8,At Risk,41-55
+CUST10529,Dhanuk Gokhale,samaira55@yahoo.com,Not Disclosed,62,Chennai,Married,0,2023-10-22,24,25212.18,28,3,3,4,334,10,Big Spenders,56-75
+CUST10530,Anika Kanda,misha62@gmail.com,Male,32,Hyderabad,Widowed,1,2022-04-21,22,24954.25,76,2,2,4,224,8,Others,26-40
+CUST10531,Ojas Ray,emani@hotmail.com,Male,59,Delhi,Married,1,2023-07-22,17,12053.75,96,1,1,1,111,3,Lost,56-75
+CUST10532,Eva Swaminathan,bhamini27@gmail.com,Not Disclosed,27,Hyderabad,Divorced,2,2020-10-12,27,24668.05,94,1,4,4,144,9,At Risk,26-40
+CUST10533,Indrajit Vora,vanya18@raj.biz,Female,75,Chennai,Single,1,2024-05-09,28,24125.46,20,4,5,3,453,12,Loyal Customers,56-75
+CUST10534,Romil Deshmukh,vartyneysa@gola-baria.com,Male,51,Pune,Married,2,2023-03-27,29,28466.57,88,1,5,5,155,11,At Risk,41-55
+CUST10535,Amira Taneja,fdate@borde.com,Male,62,Mumbai,Divorced,0,2022-08-22,16,17192.4,4,5,1,1,511,7,Others,56-75
+CUST10536,Gatik Bhakta,anayaratti@hotmail.com,Not Disclosed,30,Delhi,Single,2,2023-09-14,26,24791.83,46,2,4,4,244,10,Loyal Customers,26-40
+CUST10537,Eshani Brahmbhatt,bijuchandra@hotmail.com,Male,73,Kolkata,Divorced,0,2023-12-22,23,27334.83,13,4,3,4,434,11,Potential Loyalists,56-75
+CUST10538,Nayantara Shanker,cdhillon@yahoo.com,Not Disclosed,54,Jaipur,Widowed,2,2022-04-09,25,31479.15,52,2,4,5,245,11,Loyal Customers,41-55
+CUST10539,Anay Mani,stak@gmail.com,Male,45,Chennai,Divorced,3,2020-12-01,30,31484.36,42,3,5,5,355,13,Loyal Customers,41-55
+CUST10540,Stuvan Venkatesh,pihu41@hotmail.com,Female,44,Kolkata,Divorced,4,2021-11-07,19,16489.12,14,4,1,1,411,6,Others,41-55
+CUST10541,Reyansh Chaudry,advik45@iyengar.com,Male,30,Delhi,Married,0,2022-02-26,24,22662.22,5,5,3,3,533,11,Potential Loyalists,26-40
+CUST10542,Umang Bora,benuthkarsh@yahoo.com,Male,33,Kolkata,Widowed,2,2022-11-24,18,16713.27,134,1,1,1,111,3,Lost,26-40
+CUST10543,Aarush Walla,himmatdugar@gmail.com,Female,54,Delhi,Single,0,2024-06-25,21,23594.01,28,3,2,3,323,8,Others,41-55
+CUST10544,Jayan Zachariah,madhup39@gmail.com,Not Disclosed,18,Mumbai,Widowed,3,2021-06-10,24,28246.6,248,1,3,5,135,9,At Risk,18-25
+CUST10545,Yashvi Devi,xkeer@yahoo.com,Female,44,Bangalore,Married,2,2023-02-22,14,17520.05,7,5,1,1,511,7,Others,41-55
+CUST10546,Mamooty Gera,ehsaan68@saran.com,Not Disclosed,41,Kolkata,Divorced,1,2022-05-16,24,25082.3,30,3,3,4,334,10,Big Spenders,41-55
+CUST10547,Darshit Sura,fwagle@yahoo.com,Male,50,Pune,Married,2,2024-06-05,20,18639.33,24,4,2,2,422,8,Potential Loyalists,41-55
+CUST10548,Inaaya  Baria,samiha81@hotmail.com,Not Disclosed,41,Lucknow,Single,1,2021-12-05,17,19975.7,13,4,1,2,412,7,Others,41-55
+CUST10549,Zeeshan Batra,bbava@mallick.com,Male,58,Delhi,Widowed,4,2023-01-02,22,21075.49,64,2,2,2,222,6,Others,56-75
+CUST10550,Divyansh Baria,sandhukeya@hotmail.com,Male,41,Bangalore,Married,0,2022-12-15,27,27790.88,77,2,4,4,244,10,Loyal Customers,41-55
+CUST10551,Zeeshan Sanghvi,jhaverineelofar@yahoo.com,Female,58,Mumbai,Widowed,0,2023-04-24,20,19818.31,57,2,2,2,222,6,Others,56-75
+CUST10552,Advika Issac,eramakrishnan@venkataraman-bera.com,Not Disclosed,45,Delhi,Widowed,1,2021-11-07,20,23023.15,27,3,2,3,323,8,Others,41-55
+CUST10553,Prerak Sahni,sridharivan@sahni.com,Not Disclosed,24,Bangalore,Widowed,2,2021-10-03,37,35846.25,13,4,5,5,455,14,Champions,18-25
+CUST10554,Ishaan Kade,kaleira@hotmail.com,Not Disclosed,44,Hyderabad,Widowed,1,2022-01-04,20,15361.02,2,5,2,1,521,8,Potential Loyalists,41-55
+CUST10555,Parinaaz Hora,birnakul@kibe.com,Not Disclosed,38,Pune,Single,0,2022-04-14,22,24450.46,40,3,2,4,324,9,Big Spenders,26-40
+CUST10556,Manjari Boase,tarabora@dani.com,Not Disclosed,57,Chennai,Single,0,2021-02-13,27,22419.6,27,3,4,3,343,10,Loyal Customers,56-75
+CUST10557,Lakshit Konda,anaya68@gmail.com,Male,74,Hyderabad,Single,2,2024-07-05,20,20179.88,9,5,2,2,522,9,Potential Loyalists,56-75
+CUST10558,Rhea Gupta,sodhieshani@yahoo.com,Not Disclosed,23,Mumbai,Widowed,3,2022-05-12,25,24174.97,7,5,4,3,543,12,Loyal Customers,18-25
+CUST10559,Aaryahi Dave,wmander@gour.com,Male,23,Ahmedabad,Widowed,2,2021-01-13,22,21259.74,45,2,2,2,222,6,Others,18-25
+CUST10560,Riya Gill,agopal@hotmail.com,Not Disclosed,45,Jaipur,Divorced,1,2024-04-20,30,33199.47,25,3,5,5,355,13,Loyal Customers,41-55
+CUST10561,Charvi Guha,thakeraradhya@singh-dalia.com,Male,60,Lucknow,Single,0,2022-09-23,27,31260.4,19,4,4,5,445,13,Champions,56-75
+CUST10562,Dhanuk Sehgal,obhat@karpe.com,Not Disclosed,48,Pune,Married,0,2020-08-28,23,19145.15,6,5,3,2,532,10,Potential Loyalists,41-55
+CUST10563,Tanya Khalsa,mehulbains@yahoo.com,Female,67,Pune,Widowed,1,2021-04-15,16,15543.01,69,2,1,1,211,4,Others,56-75
+CUST10564,Inaaya  Malhotra,nirvaan04@yahoo.com,Female,50,Bangalore,Widowed,1,2023-05-02,18,19895.95,41,3,1,2,312,6,Others,41-55
+CUST10565,Kiaan Chana,davejayan@yahoo.com,Not Disclosed,55,Bangalore,Divorced,1,2021-03-17,22,20021.5,60,2,2,2,222,6,Others,41-55
+CUST10566,Shanaya Sodhi,zwalia@batra.com,Not Disclosed,43,Kolkata,Widowed,1,2023-03-30,16,19702.72,163,1,1,2,112,4,Lost,41-55
+CUST10567,Mehul Agarwal,irastogi@hans-borde.com,Not Disclosed,32,Ahmedabad,Single,0,2023-02-21,22,23612.49,50,2,2,3,223,7,Others,26-40
+CUST10568,Aarav Vora,onkarchhabra@aggarwal.com,Male,49,Delhi,Divorced,0,2022-01-12,19,15812.0,94,1,1,1,111,3,Lost,41-55
+CUST10569,Raunak Choudhry,ramakrishnanindrajit@chakraborty.biz,Female,68,Jaipur,Divorced,0,2024-03-22,16,14672.46,12,4,1,1,411,6,Others,56-75
+CUST10570,Advika Dyal,granganathan@sathe-dhar.org,Not Disclosed,26,Pune,Single,1,2021-03-29,29,30538.07,144,1,5,5,155,11,At Risk,26-40
+CUST10571,Nirvaan Bhandari,gcontractor@yahoo.com,Not Disclosed,54,Chennai,Divorced,0,2021-02-12,22,23517.22,230,1,2,3,123,6,Others,41-55
+CUST10572,Oorja Dua,navya64@andra.com,Male,52,Hyderabad,Divorced,2,2024-07-27,29,30455.41,3,5,5,5,555,15,Champions,41-55
+CUST10573,Bhavin Gade,badalaniruddh@dasgupta-aurora.com,Male,68,Pune,Divorced,0,2022-09-16,22,21276.72,18,4,2,2,422,8,Potential Loyalists,56-75
+CUST10574,Shayak Raj,jayantgill@shere.com,Female,64,Jaipur,Single,1,2022-08-17,21,22792.88,26,3,2,3,323,8,Others,56-75
+CUST10575,Kartik Kashyap,nghose@hotmail.com,Male,24,Chennai,Widowed,0,2021-03-10,23,20804.21,103,1,3,2,132,6,At Risk,18-25
+CUST10576,Nishith Dada,dhruvsetty@lal-goyal.com,Female,51,Chennai,Single,0,2024-04-04,23,17731.35,8,5,3,1,531,9,Potential Loyalists,41-55
+CUST10577,Nishith Mall,zoya12@hotmail.com,Male,57,Delhi,Single,0,2021-02-03,18,15729.6,19,4,1,1,411,6,Others,56-75
+CUST10578,Anahi Bir,kalladevansh@bose-mangal.com,Not Disclosed,37,Hyderabad,Married,1,2022-04-21,23,23728.62,120,1,3,3,133,7,At Risk,26-40
+CUST10579,Onkar Ramachandran,gbhargava@hotmail.com,Male,73,Hyderabad,Single,1,2024-07-05,23,24865.74,2,5,3,4,534,12,Potential Loyalists,56-75
+CUST10580,Anya Sahni,khushiganesan@gmail.com,Not Disclosed,71,Lucknow,Widowed,0,2022-02-07,25,19595.85,64,2,4,2,242,8,Loyal Customers,56-75
+CUST10581,Shaan Ray,sahotayuvaan@dyal-swamy.com,Male,36,Lucknow,Married,0,2023-03-30,26,28350.1,37,3,4,5,345,12,Loyal Customers,26-40
+CUST10582,Lagan Grover,jivika00@hotmail.com,Not Disclosed,34,Mumbai,Single,1,2023-04-05,19,19920.72,43,2,1,2,212,5,Others,26-40
+CUST10583,Amani Krish,onkar92@bhargava-dutt.com,Female,71,Pune,Widowed,1,2022-07-11,26,23355.49,33,3,4,3,343,10,Loyal Customers,56-75
+CUST10584,Kiaan Sibal,acherian@kunda.com,Male,29,Hyderabad,Single,3,2022-01-10,27,22445.21,28,3,4,3,343,10,Loyal Customers,26-40
+CUST10585,Aniruddh Hans,nghose@issac.com,Female,72,Kolkata,Divorced,3,2024-04-28,24,28453.03,19,4,3,5,435,12,Potential Loyalists,56-75
+CUST10586,Tanya Chaudhry,xgulati@hotmail.com,Not Disclosed,27,Bangalore,Married,0,2023-10-29,28,24996.27,30,3,5,4,354,12,Loyal Customers,26-40
+CUST10587,Ivana Viswanathan,anay68@bora-chada.org,Male,41,Delhi,Widowed,1,2021-12-04,24,25311.36,2,5,3,4,534,12,Potential Loyalists,41-55
+CUST10588,Yuvraj  Bhandari,fbala@gmail.com,Male,32,Ahmedabad,Married,2,2021-09-05,17,17384.76,17,4,1,1,411,6,Others,26-40
+CUST10589,Madhup Zacharia,rramaswamy@hotmail.com,Not Disclosed,51,Kolkata,Single,1,2024-07-27,23,19556.47,2,5,3,2,532,10,Potential Loyalists,41-55
+CUST10590,Taimur Saxena,yuvraj-biswas@gmail.com,Not Disclosed,75,Lucknow,Single,1,2024-02-06,26,27265.04,2,5,4,4,544,13,Champions,56-75
+CUST10591,Misha Seth,kanavmander@mander.com,Female,67,Ahmedabad,Married,2,2023-06-25,27,23548.72,14,4,4,3,443,11,Loyal Customers,56-75
+CUST10592,Trisha Chawla,kundashamik@hotmail.com,Not Disclosed,58,Kolkata,Single,2,2024-07-25,21,21528.53,63,2,2,3,223,7,Others,56-75
+CUST10593,Stuvan Sahni,stuvansoman@yahoo.com,Female,47,Jaipur,Single,0,2023-10-16,23,22820.48,22,4,3,3,433,10,Potential Loyalists,41-55
+CUST10594,Anahita Bhatt,divij78@yahoo.com,Female,59,Delhi,Divorced,2,2020-11-16,17,14673.51,23,4,1,1,411,6,Others,56-75
+CUST10595,Devansh Karnik,preraksarraf@hotmail.com,Female,30,Jaipur,Divorced,0,2022-03-07,24,28613.32,29,3,3,5,335,11,Big Spenders,26-40
+CUST10596,Vardaniya Lalla,wdani@hotmail.com,Male,49,Lucknow,Single,0,2024-06-20,24,16789.79,1,5,3,1,531,9,Potential Loyalists,41-55
+CUST10597,Advika Lad,zarasekhon@srivastava.com,Female,63,Lucknow,Widowed,1,2022-07-22,19,19349.46,144,1,1,2,112,4,Lost,56-75
+CUST10598,Tejas Choudhury,xgola@bahl.com,Female,71,Mumbai,Widowed,3,2021-07-14,24,21105.84,29,3,3,2,332,8,Others,56-75
+CUST10599,Shray Sahota,diya47@gmail.com,Male,45,Bangalore,Single,0,2022-03-24,18,17156.22,22,4,1,1,411,6,Others,41-55
+CUST10600,Ivana Desai,aaryahimallick@hotmail.com,Not Disclosed,45,Delhi,Married,1,2020-10-19,30,24352.04,76,2,5,3,253,10,Loyal Customers,41-55
+CUST10601,Nirvaan Dewan,rhayre@vala.org,Female,56,Kolkata,Divorced,1,2023-12-16,23,22498.58,19,4,3,3,433,10,Potential Loyalists,56-75
+CUST10602,Zain Choudhury,gbhat@vaidya-mane.net,Male,38,Bangalore,Divorced,3,2022-08-22,23,21378.57,24,4,3,3,433,10,Potential Loyalists,26-40
+CUST10603,Dhanush Edwin,mbath@kannan.com,Not Disclosed,19,Jaipur,Single,2,2020-12-05,20,15887.32,109,1,2,1,121,4,Lost,18-25
+CUST10604,Chirag Sundaram,bhaminibhatnagar@kota.com,Female,34,Delhi,Divorced,0,2023-06-29,13,12536.37,60,2,1,1,211,4,Others,26-40
+CUST10605,Inaaya  Ravel,varmamishti@mammen.com,Male,44,Kolkata,Single,1,2020-08-15,12,16138.39,92,1,1,1,111,3,Lost,41-55
+CUST10606,Hrishita Sama,shethvaibhav@bhatti.biz,Not Disclosed,26,Jaipur,Widowed,1,2020-09-19,23,22397.9,42,3,3,3,333,9,Others,26-40
+CUST10607,Lavanya Sood,shaan36@yahoo.com,Male,50,Mumbai,Widowed,2,2022-12-08,22,23266.59,37,3,2,3,323,8,Others,41-55
+CUST10608,Tara Wason,sacharnitara@hotmail.com,Female,56,Delhi,Married,2,2020-11-05,20,21884.45,402,1,2,3,123,6,Others,56-75
+CUST10609,Romil Setty,zahuja@sagar.com,Female,23,Ahmedabad,Single,1,2024-06-26,21,18714.42,65,2,2,2,222,6,Others,18-25
+CUST10610,Chirag Kadakia,dishani02@yahoo.com,Male,22,Delhi,Single,1,2024-02-28,23,22279.89,5,5,3,3,533,11,Potential Loyalists,18-25
+CUST10611,Indrajit Mahal,priyanshmadan@kothari.org,Female,37,Delhi,Widowed,2,2022-08-21,28,24531.18,2,5,5,4,554,14,Champions,26-40
+CUST10612,Hunar Dugar,mdeshpande@yahoo.com,Female,72,Bangalore,Divorced,3,2022-07-02,22,23820.03,5,5,2,3,523,10,Potential Loyalists,56-75
+CUST10613,Renee Zacharia,aptemadhav@hotmail.com,Male,38,Lucknow,Married,4,2023-02-03,28,28177.51,11,5,5,5,555,15,Champions,26-40
+CUST10614,Manjari Samra,wmallick@gmail.com,Not Disclosed,67,Hyderabad,Divorced,4,2021-07-10,17,13111.06,1,5,1,1,511,7,Others,56-75
+CUST10615,Vanya Dada,samairachaudhry@hotmail.com,Female,71,Jaipur,Divorced,2,2020-12-04,23,21038.27,69,2,3,2,232,7,At Risk,56-75
+CUST10616,Diya Buch,navya49@sanghvi.com,Not Disclosed,18,Pune,Divorced,3,2021-04-09,32,31208.46,119,1,5,5,155,11,At Risk,18-25
+CUST10617,Tiya Chauhan,lbhatti@agarwal-chand.com,Male,27,Hyderabad,Married,0,2022-05-18,29,32881.78,41,3,5,5,355,13,Loyal Customers,26-40
+CUST10618,Trisha Chopra,zainadara@yahoo.com,Female,30,Bangalore,Married,2,2021-09-13,25,19407.46,51,2,4,2,242,8,Loyal Customers,26-40
+CUST10619,Zeeshan Mangal,chadakeya@gmail.com,Not Disclosed,22,Chennai,Widowed,3,2024-05-14,18,21559.69,35,3,1,3,313,7,Others,18-25
+CUST10620,Divyansh Balakrishnan,irahegde@hotmail.com,Male,28,Mumbai,Widowed,0,2024-01-19,22,20337.14,21,4,2,2,422,8,Potential Loyalists,26-40
+CUST10621,Khushi Singhal,drishyatank@krish.com,Male,62,Ahmedabad,Married,2,2022-02-08,30,33635.49,45,2,5,5,255,12,Loyal Customers,56-75
+CUST10622,Jivin Subramanian,stuvan73@hotmail.com,Female,50,Pune,Divorced,0,2024-06-07,16,12896.12,38,3,1,1,311,5,Others,41-55
+CUST10623,Sana Contractor,nakul64@dalal.info,Male,70,Hyderabad,Single,1,2023-07-28,14,16212.51,134,1,1,1,111,3,Lost,56-75
+CUST10624,Zara Chaudhuri,azad33@hotmail.com,Not Disclosed,70,Jaipur,Widowed,0,2024-04-24,16,16533.53,9,5,1,1,511,7,Others,56-75
+CUST10625,Gatik Magar,gkala@rama-karnik.com,Male,47,Kolkata,Single,0,2021-03-27,24,21189.38,165,1,3,2,132,6,At Risk,41-55
+CUST10626,Biju Hayre,adahlall@kumer.net,Male,37,Hyderabad,Divorced,3,2023-12-17,28,28290.13,117,1,5,5,155,11,At Risk,26-40
+CUST10627,Suhana Grover,rravi@kumar-sunder.com,Female,40,Ahmedabad,Divorced,0,2023-02-21,20,21236.11,17,4,2,2,422,8,Potential Loyalists,26-40
+CUST10628,Aaina Saini,dhanukvarma@basak.biz,Male,58,Pune,Single,0,2021-11-26,25,22541.4,76,2,4,3,243,9,Loyal Customers,56-75
+CUST10629,Bhamini Rege,hegdeshray@yahoo.com,Female,46,Ahmedabad,Single,0,2023-09-22,18,15593.1,28,3,1,1,311,5,Others,41-55
+CUST10630,Zeeshan Chaudry,mehul22@sahni-vohra.net,Male,30,Mumbai,Married,2,2024-06-30,22,20283.27,6,5,2,2,522,9,Potential Loyalists,26-40
+CUST10631,Manjari Mannan,tsandal@yahoo.com,Male,57,Lucknow,Single,1,2024-05-25,22,16194.66,7,5,2,1,521,8,Potential Loyalists,56-75
+CUST10632,Pranay Comar,vsharma@gmail.com,Not Disclosed,19,Jaipur,Married,2,2023-09-13,28,31576.39,5,5,5,5,555,15,Champions,18-25
+CUST10633,Yasmin Soni,nishithgoda@sehgal.info,Male,71,Jaipur,Single,0,2023-01-13,30,30800.47,16,4,5,5,455,14,Champions,56-75
+CUST10634,Ojas Ahuja,hridaan51@gmail.com,Male,19,Bangalore,Divorced,3,2023-10-13,22,18866.87,16,4,2,2,422,8,Potential Loyalists,18-25
+CUST10635,Yakshit Rana,hcherian@tak.com,Male,51,Jaipur,Divorced,0,2022-03-21,24,29768.69,76,2,3,5,235,10,At Risk,41-55
+CUST10636,Anahita Som,buchtanya@gmail.com,Male,52,Ahmedabad,Divorced,0,2022-03-20,16,16537.71,47,2,1,1,211,4,Others,41-55
+CUST10637,Bhavin Mandal,tanyakrish@yahoo.com,Not Disclosed,42,Kolkata,Widowed,0,2024-06-05,23,20622.71,49,2,3,2,232,7,At Risk,41-55
+CUST10638,Lavanya Balasubramanian,anvidey@hotmail.com,Male,66,Pune,Widowed,0,2021-06-07,20,19509.19,143,1,2,2,122,5,Lost,56-75
+CUST10639,Dishani Sharaf,brahmbhattkartik@gmail.com,Not Disclosed,31,Jaipur,Single,1,2021-05-02,18,16082.87,149,1,1,1,111,3,Lost,26-40
+CUST10640,Aaina Saran,neelofararora@dhillon-kumer.com,Female,27,Hyderabad,Divorced,1,2024-02-21,21,23559.63,33,3,2,3,323,8,Others,26-40
+CUST10641,Jayan Dixit,zoya79@kumar.com,Female,64,Lucknow,Widowed,2,2021-10-14,28,28951.6,8,5,5,5,555,15,Champions,56-75
+CUST10642,Shaan Gokhale,samravivaan@gmail.com,Male,69,Mumbai,Married,1,2021-06-13,24,22796.35,142,1,3,3,133,7,At Risk,56-75
+CUST10643,Indrans Goda,arnavsaraf@yahoo.com,Not Disclosed,42,Jaipur,Divorced,1,2021-03-30,19,16071.88,24,4,1,1,411,6,Others,41-55
+CUST10644,Shray Ghose,nakuljohal@balay.com,Male,30,Ahmedabad,Widowed,4,2022-07-15,30,26997.56,12,4,5,4,454,13,Champions,26-40
+CUST10645,Shamik Rau,korpalrenee@yahoo.com,Not Disclosed,19,Lucknow,Divorced,0,2022-11-07,13,12004.05,10,5,1,1,511,7,Others,18-25
+CUST10646,Aarna Hari,jhanvi63@samra.com,Not Disclosed,65,Jaipur,Married,0,2021-02-20,25,21739.28,375,1,4,3,143,8,At Risk,56-75
+CUST10647,Shlok Golla,dhanush08@yahoo.com,Male,48,Bangalore,Single,2,2021-08-11,25,23233.06,3,5,4,3,543,12,Loyal Customers,41-55
+CUST10648,Baiju Golla,manjarirout@hotmail.com,Female,74,Ahmedabad,Single,0,2021-03-30,31,32054.27,55,2,5,5,255,12,Loyal Customers,56-75
+CUST10649,Abram Khare,bsodhi@gmail.com,Male,71,Mumbai,Widowed,1,2020-10-03,29,33119.41,26,3,5,5,355,13,Loyal Customers,56-75
+CUST10650,Ehsaan Dara,manikya01@gmail.com,Male,70,Hyderabad,Widowed,2,2022-04-20,25,21513.15,10,5,4,3,543,12,Loyal Customers,56-75
+CUST10651,Bhamini Shroff,faiyaz72@yahoo.com,Male,73,Kolkata,Married,0,2022-05-27,21,18382.13,157,1,2,2,122,5,Lost,56-75
+CUST10652,Khushi Madan,dixitkiaan@yahoo.com,Female,50,Pune,Widowed,1,2021-11-27,29,26380.56,102,1,5,4,154,10,At Risk,41-55
+CUST10653,Tanya Agarwal,ebhakta@yahoo.com,Female,45,Lucknow,Married,2,2022-07-20,19,18189.23,24,4,1,2,412,7,Others,41-55
+CUST10654,Arnav Boase,vardaniya56@gmail.com,Female,34,Kolkata,Divorced,1,2022-01-28,20,18645.46,17,4,2,2,422,8,Potential Loyalists,26-40
+CUST10655,Anahita Trivedi,kismatcontractor@yahoo.com,Not Disclosed,32,Kolkata,Single,0,2024-04-03,20,18436.4,4,5,2,2,522,9,Potential Loyalists,26-40
+CUST10656,Inaaya  Issac,tara19@venkatesh-bumb.org,Not Disclosed,58,Chennai,Single,0,2021-04-08,27,23431.77,66,2,4,3,243,9,Loyal Customers,56-75
+CUST10657,Navya Boase,mallickrati@khatri.net,Not Disclosed,49,Mumbai,Widowed,3,2022-06-05,28,31941.74,18,4,5,5,455,14,Champions,41-55
+CUST10658,Azad Yogi,rswamy@hotmail.com,Not Disclosed,59,Hyderabad,Widowed,1,2021-02-19,28,24166.19,74,2,5,3,253,10,Loyal Customers,56-75
+CUST10659,Onkar Mane,ela59@gmail.com,Male,74,Chennai,Single,0,2024-04-21,23,20372.5,24,4,3,2,432,9,Potential Loyalists,56-75
+CUST10660,Madhup Kothari,samaira31@hotmail.com,Not Disclosed,51,Lucknow,Divorced,0,2021-05-04,30,31340.24,53,2,5,5,255,12,Loyal Customers,41-55
+CUST10661,Drishya Som,anvi72@samra.net,Male,45,Ahmedabad,Widowed,2,2021-09-05,22,22575.08,1,5,2,3,523,10,Potential Loyalists,41-55
+CUST10662,Badal Mangal,chirag89@gmail.com,Female,65,Kolkata,Single,4,2024-06-11,18,15678.99,1,5,1,1,511,7,Others,56-75
+CUST10663,Hunar Sangha,myra39@yahoo.com,Female,25,Ahmedabad,Divorced,0,2023-02-03,22,17384.0,93,1,2,1,121,4,Lost,18-25
+CUST10664,Aarav Singhal,ananddhanuk@srinivasan-golla.biz,Male,38,Jaipur,Married,0,2023-05-31,21,15592.0,42,3,2,1,321,6,Others,26-40
+CUST10665,Aarush Taneja,dasbiju@yahoo.com,Not Disclosed,23,Bangalore,Widowed,1,2021-05-16,19,14124.56,49,2,1,1,211,4,Others,18-25
+CUST10666,Umang Majumdar,olal@sharma.info,Not Disclosed,70,Pune,Widowed,2,2021-01-19,22,18803.96,195,1,2,2,122,5,Lost,56-75
+CUST10667,Anahita Dalal,kalitakismat@hotmail.com,Male,54,Pune,Single,3,2023-04-06,17,16455.95,213,1,1,1,111,3,Lost,41-55
+CUST10668,Shray Kurian,vivaankothari@yahoo.com,Male,21,Mumbai,Divorced,0,2022-03-05,14,15743.57,50,2,1,1,211,4,Others,18-25
+CUST10669,Biju Jani,prishabora@yahoo.com,Female,29,Jaipur,Widowed,2,2022-02-22,29,27169.03,36,3,5,4,354,12,Loyal Customers,26-40
+CUST10670,Ayesha Jhaveri,walitejas@yahoo.com,Not Disclosed,39,Mumbai,Widowed,3,2021-05-21,16,14649.88,37,3,1,1,311,5,Others,26-40
+CUST10671,Vardaniya Sheth,saanviroy@gmail.com,Male,72,Hyderabad,Divorced,2,2022-02-12,34,39763.52,111,1,5,5,155,11,At Risk,56-75
+CUST10672,Badal Sha,shamik01@gmail.com,Not Disclosed,21,Mumbai,Widowed,1,2024-04-16,16,14824.69,15,4,1,1,411,6,Others,18-25
+CUST10673,Samar Cheema,achaudhary@bhatti-dugal.org,Female,27,Bangalore,Married,0,2021-02-27,19,21166.77,6,5,1,2,512,8,Others,26-40
+CUST10674,Anay Mangat,babusiya@johal.com,Male,29,Chennai,Single,1,2021-05-09,20,21250.83,78,1,2,2,122,5,Lost,26-40
+CUST10675,Bhavin Yadav,rsetty@keer.info,Not Disclosed,51,Bangalore,Single,2,2022-10-03,29,28631.71,78,1,5,5,155,11,At Risk,41-55
+CUST10676,Jivika Garg,manikya03@chauhan.biz,Male,70,Ahmedabad,Widowed,0,2023-04-29,25,31814.14,74,2,4,5,245,11,Loyal Customers,56-75
+CUST10677,Myra Bhatt,aradhyavohra@raj.com,Male,56,Kolkata,Widowed,1,2023-10-12,26,24491.39,9,5,4,4,544,13,Champions,56-75
+CUST10678,Veer Kapadia,ramachandranzara@yahoo.com,Female,35,Pune,Divorced,1,2023-06-29,27,23609.4,55,2,4,3,243,9,Loyal Customers,26-40
+CUST10679,Trisha Balan,jayant89@bandi-shere.com,Male,23,Pune,Widowed,0,2023-04-15,27,23396.93,26,3,4,3,343,10,Loyal Customers,18-25
+CUST10680,Rasha Tak,inaaya-ray@gmail.com,Female,28,Jaipur,Married,0,2020-12-10,17,17161.31,22,4,1,1,411,6,Others,26-40
+CUST10681,Hunar Krishna,nityasoman@randhawa.com,Female,65,Pune,Divorced,4,2021-11-30,22,19884.08,49,2,2,2,222,6,Others,56-75
+CUST10682,Tanya Madan,rbajwa@hotmail.com,Not Disclosed,47,Kolkata,Widowed,0,2020-11-01,21,22836.18,8,5,2,3,523,10,Potential Loyalists,41-55
+CUST10683,Amira Karan,taimur71@balay-chahal.com,Female,52,Jaipur,Married,0,2023-05-01,23,29468.39,22,4,3,5,435,12,Potential Loyalists,41-55
+CUST10684,Kashvi Hora,indranskohli@ghosh.info,Not Disclosed,22,Ahmedabad,Widowed,0,2023-10-17,29,24484.94,29,3,5,4,354,12,Loyal Customers,18-25
+CUST10685,Saira Venkatesh,divit41@bhardwaj.net,Not Disclosed,34,Pune,Single,0,2023-02-10,19,18089.59,196,1,1,1,111,3,Lost,26-40
+CUST10686,Advika Dhawan,jraja@yahoo.com,Female,25,Hyderabad,Married,0,2022-06-14,22,17468.92,62,2,2,1,221,5,Others,18-25
+CUST10687,Dhanuk Thaker,mandervivaan@hotmail.com,Male,29,Delhi,Single,1,2023-01-19,22,23117.41,50,2,2,3,223,7,Others,26-40
+CUST10688,Keya Sachdeva,gatik94@yahoo.com,Not Disclosed,59,Pune,Single,0,2021-02-15,19,17971.02,70,2,1,1,211,4,Others,56-75
+CUST10689,Vidur Madan,isandal@bail-sanghvi.com,Male,51,Pune,Married,1,2021-07-08,21,22525.14,221,1,2,3,123,6,Others,41-55
+CUST10690,Shayak Baria,iben@gmail.com,Female,25,Chennai,Divorced,3,2023-11-03,18,29243.81,43,2,1,5,215,8,Others,18-25
+CUST10691,Anahi Jani,bbadami@hegde.org,Not Disclosed,42,Ahmedabad,Single,0,2022-08-23,15,17465.64,110,1,1,1,111,3,Lost,41-55
+CUST10692,Mannat Ranganathan,uthkarshbala@rout.info,Not Disclosed,46,Jaipur,Divorced,4,2023-06-20,24,24359.38,19,4,3,4,434,11,Potential Loyalists,41-55
+CUST10693,Drishya Tank,zaina23@hotmail.com,Female,63,Kolkata,Divorced,0,2020-08-04,22,21159.38,22,4,2,2,422,8,Potential Loyalists,56-75
+CUST10694,Nitara Chaudhry,urvi74@yahoo.com,Male,39,Chennai,Widowed,0,2022-06-13,22,22082.65,22,4,2,3,423,9,Potential Loyalists,26-40
+CUST10695,Oorja Bassi,lmangal@dara.com,Not Disclosed,68,Chennai,Married,0,2021-04-05,27,24610.36,34,3,4,4,344,11,Loyal Customers,56-75
+CUST10696,Faiyaz Sarin,omannan@hotmail.com,Not Disclosed,71,Delhi,Married,1,2022-06-27,30,40035.48,37,3,5,5,355,13,Loyal Customers,56-75
+CUST10697,Manikya Bhalla,kdass@dora.com,Not Disclosed,32,Chennai,Married,2,2020-12-24,30,31834.3,46,2,5,5,255,12,Loyal Customers,26-40
+CUST10698,Nirvaan Kale,ebandi@jayaraman-shankar.net,Female,28,Bangalore,Widowed,1,2023-02-22,15,15353.75,29,3,1,1,311,5,Others,26-40
+CUST10699,Renee Bhat,tripathipriyansh@yahoo.com,Female,63,Mumbai,Single,0,2023-01-11,27,23599.96,21,4,4,3,443,11,Loyal Customers,56-75
+CUST10700,Divij Magar,hayrepari@yahoo.com,Male,27,Hyderabad,Widowed,1,2024-03-13,17,19200.63,5,5,1,2,512,8,Others,26-40
+CUST10701,Siya Sampath,qbail@sandal-hayre.biz,Not Disclosed,35,Kolkata,Divorced,3,2024-07-23,29,21017.69,17,4,5,2,452,11,Loyal Customers,26-40
+CUST10702,Riya Sandhu,devanshkrish@cheema-bera.info,Female,23,Lucknow,Single,2,2022-07-01,21,24844.72,101,1,2,4,124,7,Others,18-25
+CUST10703,Myra Jain,suraranbir@gmail.com,Not Disclosed,65,Pune,Married,0,2021-05-30,21,23938.16,55,2,2,3,223,7,Others,56-75
+CUST10704,Aradhya Shanker,urvirajan@gmail.com,Male,19,Bangalore,Divorced,0,2023-11-16,23,25490.21,12,4,3,4,434,11,Potential Loyalists,18-25
+CUST10705,Dishani Guha,mahalarnav@yahoo.com,Female,43,Jaipur,Divorced,2,2023-09-27,18,20825.95,60,2,1,2,212,5,Others,41-55
+CUST10706,Anahita Buch,sacharrohan@hotmail.com,Not Disclosed,34,Jaipur,Widowed,3,2023-08-07,22,22626.21,22,4,2,3,423,9,Potential Loyalists,26-40
+CUST10707,Mannat Lala,arhaan71@gmail.com,Not Disclosed,43,Pune,Married,0,2021-10-26,22,19681.27,18,4,2,2,422,8,Potential Loyalists,41-55
+CUST10708,Rati Rau,alia06@gmail.com,Not Disclosed,38,Bangalore,Single,2,2023-09-21,19,20574.71,15,4,1,2,412,7,Others,26-40
+CUST10709,Shray Chaudhry,nirvaanbiswas@gmail.com,Female,58,Mumbai,Divorced,1,2021-10-30,23,21982.81,11,5,3,3,533,11,Potential Loyalists,56-75
+CUST10710,Divit Toor,saksham79@ram.biz,Not Disclosed,73,Mumbai,Widowed,1,2024-02-18,31,25599.91,13,4,5,4,454,13,Champions,56-75
+CUST10711,Miraan Shah,joshiishita@choudhury-mallick.com,Male,66,Jaipur,Divorced,3,2023-01-12,19,19527.1,77,2,1,2,212,5,Others,56-75
+CUST10712,Yuvraj  Sundaram,hanshkamdar@gmail.com,Not Disclosed,68,Kolkata,Single,1,2023-02-10,17,13125.9,49,2,1,1,211,4,Others,56-75
+CUST10713,Saira Talwar,sumerkeer@yahoo.com,Not Disclosed,46,Delhi,Widowed,1,2021-01-14,23,27701.45,107,1,3,4,134,8,At Risk,41-55
+CUST10714,Khushi Vasa,prerakbanik@hotmail.com,Male,72,Lucknow,Single,0,2023-11-05,16,13656.35,12,4,1,1,411,6,Others,56-75
+CUST10715,Nirvaan Sagar,urvi22@kashyap.com,Not Disclosed,56,Kolkata,Divorced,0,2024-03-20,24,21794.46,70,2,3,3,233,8,At Risk,56-75
+CUST10716,Romil Shah,fkapoor@bala.biz,Not Disclosed,20,Bangalore,Divorced,1,2024-04-04,31,30340.3,4,5,5,5,555,15,Champions,18-25
+CUST10717,Neysa Sengupta,ranbir25@hotmail.com,Not Disclosed,44,Bangalore,Widowed,2,2024-01-06,26,25772.54,4,5,4,4,544,13,Champions,41-55
+CUST10718,Divij Shukla,ratigopal@gmail.com,Not Disclosed,69,Lucknow,Divorced,2,2024-03-05,21,23920.64,1,5,2,3,523,10,Potential Loyalists,56-75
+CUST10719,Nirvaan Saxena,parinaaz84@yogi.com,Male,67,Kolkata,Widowed,3,2024-07-23,23,28344.0,3,5,3,5,535,13,Potential Loyalists,56-75
+CUST10720,Veer Sahni,tellaaarav@chakraborty.com,Female,28,Pune,Widowed,1,2024-06-30,35,35168.68,4,5,5,5,555,15,Champions,26-40
+CUST10721,Drishya Biswas,advikavala@hotmail.com,Not Disclosed,75,Bangalore,Single,2,2022-02-28,22,23759.26,7,5,2,3,523,10,Potential Loyalists,56-75
+CUST10722,Renee Khatri,nirvi21@bhavsar.biz,Not Disclosed,43,Ahmedabad,Widowed,1,2020-12-23,27,27985.49,49,2,4,5,245,11,Loyal Customers,41-55
+CUST10723,Mamooty Sur,bakshilavanya@gmail.com,Male,69,Ahmedabad,Married,2,2021-04-05,19,12865.45,16,4,1,1,411,6,Others,56-75
+CUST10724,Abram Tak,mannatguha@yahoo.com,Female,42,Ahmedabad,Single,0,2020-08-07,24,27372.26,2,5,3,4,534,12,Potential Loyalists,41-55
+CUST10725,Umang Ranganathan,waglezoya@hotmail.com,Male,25,Delhi,Widowed,3,2021-03-17,20,21723.2,12,4,2,3,423,9,Potential Loyalists,18-25
+CUST10726,Shayak Agrawal,msen@gmail.com,Female,33,Hyderabad,Single,0,2023-03-12,22,21731.94,8,5,2,3,523,10,Potential Loyalists,26-40
+CUST10727,Anahita Dada,chokshikismat@boase.com,Male,70,Delhi,Single,1,2020-09-01,26,26903.26,115,1,4,4,144,9,At Risk,56-75
+CUST10728,Elakshi Lal,alishababu@chahal.com,Male,20,Ahmedabad,Widowed,0,2023-08-14,18,18860.99,16,4,1,2,412,7,Others,18-25
+CUST10729,Dishani Contractor,grewaljayan@salvi.net,Female,25,Mumbai,Widowed,4,2024-03-26,6,5052.69,36,3,1,1,311,5,Others,18-25
+CUST10730,Shray Sheth,kiara31@bail.net,Not Disclosed,57,Hyderabad,Married,1,2021-08-15,20,21032.57,69,2,2,2,222,6,Others,56-75
+CUST10731,Zain Dutt,soodneelofar@hotmail.com,Female,74,Bangalore,Divorced,2,2021-05-02,21,20494.81,77,2,2,2,222,6,Others,56-75
+CUST10732,Samar Khare,yakshitbawa@savant-raval.biz,Female,70,Jaipur,Married,1,2021-08-17,29,28783.09,83,1,5,5,155,11,At Risk,56-75
+CUST10733,Tanya Sood,sanenavya@gmail.com,Male,58,Mumbai,Single,2,2022-09-04,26,25890.21,36,3,4,4,344,11,Loyal Customers,56-75
+CUST10734,Myra Dave,bandizoya@hotmail.com,Female,24,Pune,Single,0,2023-10-25,30,30211.98,35,3,5,5,355,13,Loyal Customers,18-25
+CUST10735,Advik Swaminathan,raghav93@mammen-borah.info,Not Disclosed,21,Ahmedabad,Divorced,1,2023-05-29,27,26650.39,1,5,4,4,544,13,Champions,18-25
+CUST10736,Diya Hora,reddybiju@yahoo.com,Not Disclosed,66,Ahmedabad,Widowed,1,2020-10-01,22,20743.1,134,1,2,2,122,5,Lost,56-75
+CUST10737,Samiha Chaudhari,ckeer@hotmail.com,Not Disclosed,32,Ahmedabad,Married,1,2022-01-29,18,18145.49,105,1,1,1,111,3,Lost,26-40
+CUST10738,Samarth Talwar,zsetty@gmail.com,Not Disclosed,19,Chennai,Widowed,0,2021-05-21,23,20721.98,305,1,3,2,132,6,At Risk,18-25
+CUST10739,Raghav Raja,emir56@hotmail.com,Female,69,Bangalore,Divorced,0,2024-02-25,20,19495.04,3,5,2,2,522,9,Potential Loyalists,56-75
+CUST10740,Anvi Choudhury,elarajan@rao-kaur.com,Female,66,Hyderabad,Divorced,3,2022-05-18,15,12293.19,41,3,1,1,311,5,Others,56-75
+CUST10741,Yakshit Verma,kanav79@hotmail.com,Male,53,Hyderabad,Single,0,2021-01-04,23,17101.42,71,2,3,1,231,6,At Risk,41-55
+CUST10742,Kimaya Guha,daniayesha@deep-rana.com,Female,40,Bangalore,Widowed,2,2023-06-10,26,29405.57,10,5,4,5,545,14,Champions,26-40
+CUST10743,Vihaan Bawa,shrayvarkey@chahal.org,Female,75,Lucknow,Widowed,0,2020-12-08,33,28176.99,13,4,5,5,455,14,Champions,56-75
+CUST10744,Neelofar Som,kdhawan@trivedi.com,Male,51,Ahmedabad,Divorced,0,2021-01-24,27,23672.84,33,3,4,3,343,10,Loyal Customers,41-55
+CUST10745,Ira Chandran,nirvi73@ratta-sarma.com,Male,32,Hyderabad,Widowed,1,2023-02-28,21,14006.23,3,5,2,1,521,8,Potential Loyalists,26-40
+CUST10746,Jayesh Gandhi,nehmatwalla@bhakta-gade.org,Male,49,Jaipur,Married,1,2023-08-17,25,26244.16,15,4,4,4,444,12,Champions,41-55
+CUST10747,Jayesh Agarwal,ymadan@yahoo.com,Female,23,Jaipur,Divorced,0,2022-12-28,28,23626.81,4,5,5,3,553,13,Loyal Customers,18-25
+CUST10748,Shayak Bir,mahika72@yahoo.com,Male,45,Kolkata,Married,0,2020-11-04,21,20786.26,34,3,2,2,322,7,Others,41-55
+CUST10749,Anaya Batra,mallickkabir@yahoo.com,Female,70,Jaipur,Married,0,2021-05-22,27,29668.14,6,5,4,5,545,14,Champions,56-75
+CUST10750,Ritvik Sharaf,taimursachar@hotmail.com,Female,41,Chennai,Divorced,2,2021-11-21,19,15889.87,104,1,1,1,111,3,Lost,41-55
+CUST10751,Hrishita Vohra,qchokshi@loke.com,Not Disclosed,66,Bangalore,Single,0,2021-02-16,15,10536.13,137,1,1,1,111,3,Lost,56-75
+CUST10752,Vedika Ganguly,odass@balakrishnan.com,Female,75,Lucknow,Single,1,2021-02-19,28,35848.37,10,5,5,5,555,15,Champions,56-75
+CUST10753,Armaan Sharaf,chadoorja@gmail.com,Male,62,Hyderabad,Divorced,2,2023-02-22,19,21106.39,20,4,1,2,412,7,Others,56-75
+CUST10754,Zoya Tara,saneyuvraj@sridhar-ratti.com,Male,22,Kolkata,Divorced,2,2021-05-22,21,25437.19,11,5,2,4,524,11,Potential Loyalists,18-25
+CUST10755,Elakshi Dara,aaryahi20@ranganathan.com,Female,66,Hyderabad,Single,4,2022-11-16,28,31264.05,54,2,5,5,255,12,Loyal Customers,56-75
+CUST10756,Shlok Hans,wkhalsa@hotmail.com,Female,39,Lucknow,Divorced,2,2020-09-14,12,16036.83,40,3,1,1,311,5,Others,26-40
+CUST10757,Adira Balasubramanian,jiya00@yahoo.com,Female,39,Lucknow,Divorced,3,2023-05-12,26,25630.57,4,5,4,4,544,13,Champions,26-40
+CUST10758,Kiaan Hayer,mamootykurian@gmail.com,Not Disclosed,35,Chennai,Single,3,2021-03-25,30,29783.06,19,4,5,5,455,14,Champions,26-40
+CUST10759,Zain Karan,azadmander@issac.net,Female,32,Lucknow,Widowed,3,2024-02-16,27,23852.67,5,5,4,3,543,12,Loyal Customers,26-40
+CUST10760,Hridaan Sule,ngara@sagar.com,Female,63,Mumbai,Single,1,2022-04-14,18,18263.42,213,1,1,2,112,4,Lost,56-75
+CUST10761,Krish Gill,royaaryahi@hotmail.com,Male,28,Lucknow,Married,2,2020-09-18,24,25740.25,152,1,3,4,134,8,At Risk,26-40
+CUST10762,Adira Din,vritikakurian@bhavsar.com,Not Disclosed,46,Ahmedabad,Widowed,1,2024-06-08,23,19526.58,34,3,3,2,332,8,Others,41-55
+CUST10763,Adira Chokshi,abava@buch-maharaj.com,Male,22,Kolkata,Married,2,2022-12-31,23,22951.77,140,1,3,3,133,7,At Risk,18-25
+CUST10764,Seher Toor,zchar@wali.com,Male,71,Pune,Widowed,1,2022-10-09,24,23822.0,14,4,3,3,433,10,Potential Loyalists,56-75
+CUST10765,Jhanvi Bhargava,subramaniamivana@yahoo.com,Female,68,Bangalore,Widowed,0,2021-01-23,12,14202.53,90,1,1,1,111,3,Lost,56-75
+CUST10766,Emir Kata,mannshaan@hotmail.com,Female,53,Mumbai,Divorced,0,2022-02-01,27,25673.55,28,3,4,4,344,11,Loyal Customers,41-55
+CUST10767,Sahil Karnik,reyanshlata@subramaniam.com,Male,34,Jaipur,Divorced,1,2022-06-08,24,30431.89,77,2,3,5,235,10,At Risk,26-40
+CUST10768,Aaryahi Kale,jgokhale@chad.info,Female,39,Jaipur,Divorced,0,2024-07-15,21,17705.64,13,4,2,1,421,7,Potential Loyalists,26-40
+CUST10769,Ritvik Sheth,ndara@hotmail.com,Male,37,Jaipur,Divorced,1,2022-09-12,27,25229.08,1,5,4,4,544,13,Champions,26-40
+CUST10770,Hansh Balasubramanian,singhalahana@yahoo.com,Female,28,Ahmedabad,Divorced,2,2023-11-28,26,19415.59,67,2,4,2,242,8,Loyal Customers,26-40
+CUST10771,Lakshay Dhillon,dharmajantara@gmail.com,Female,27,Ahmedabad,Widowed,3,2023-05-31,26,26455.82,50,2,4,4,244,10,Loyal Customers,26-40
+CUST10772,Nirvi Chacko,nchad@tailor-date.com,Female,60,Pune,Married,3,2022-10-31,31,29948.85,47,2,5,5,255,12,Loyal Customers,56-75
+CUST10773,Ivana D’Alia,shanaya03@gmail.com,Female,20,Delhi,Married,4,2023-11-12,22,25221.36,32,3,2,4,324,9,Big Spenders,18-25
+CUST10774,Bhavin Bhalla,kalakiara@lad.com,Female,21,Jaipur,Divorced,0,2023-04-06,23,22206.46,18,4,3,3,433,10,Potential Loyalists,18-25
+CUST10775,Zaina Luthra,jrau@yahoo.com,Male,57,Chennai,Married,3,2023-06-29,27,24696.28,54,2,4,4,244,10,Loyal Customers,56-75
+CUST10776,Tanya Sandal,gatik84@gmail.com,Female,33,Lucknow,Divorced,1,2022-04-12,33,41050.76,4,5,5,5,555,15,Champions,26-40
+CUST10777,Reyansh Bala,taimur18@devan-savant.com,Not Disclosed,33,Jaipur,Single,0,2021-10-27,27,26496.19,32,3,4,4,344,11,Loyal Customers,26-40
+CUST10778,Shayak Ghosh,vardaniya74@contractor.biz,Male,59,Pune,Single,0,2020-10-23,22,26091.74,79,1,2,4,124,7,Others,56-75
+CUST10779,Mannat Jhaveri,dchoudhry@hotmail.com,Not Disclosed,35,Lucknow,Married,3,2022-07-28,26,26214.1,39,3,4,4,344,11,Loyal Customers,26-40
+CUST10780,Sara Kulkarni,mchandra@hotmail.com,Female,36,Bangalore,Single,0,2023-04-07,28,24476.45,36,3,5,4,354,12,Loyal Customers,26-40
+CUST10781,Mishti Bora,sumer14@gmail.com,Female,73,Jaipur,Single,1,2021-02-20,24,20433.5,15,4,3,2,432,9,Potential Loyalists,56-75
+CUST10782,Advik Wable,qkaran@hotmail.com,Female,21,Hyderabad,Divorced,1,2021-12-07,29,31020.65,46,2,5,5,255,12,Loyal Customers,18-25
+CUST10783,Renee Sharma,aarna23@thaman.org,Not Disclosed,49,Lucknow,Married,1,2022-01-09,17,22564.98,79,1,1,3,113,5,Others,41-55
+CUST10784,Miraan Mahajan,oorjabhasin@varghese.com,Not Disclosed,23,Chennai,Widowed,3,2022-03-19,19,17439.24,1,5,1,1,511,7,Others,18-25
+CUST10785,Arnav Jhaveri,sairasandal@gmail.com,Male,67,Hyderabad,Widowed,3,2023-09-06,18,19512.46,7,5,1,2,512,8,Others,56-75
+CUST10786,Biju Rao,badamikanav@balay-guha.org,Not Disclosed,44,Kolkata,Married,0,2022-07-23,22,17571.94,12,4,2,1,421,7,Potential Loyalists,41-55
+CUST10787,Pihu Dutta,jayan94@yahoo.com,Male,36,Mumbai,Divorced,2,2023-02-11,29,27403.98,12,4,5,4,454,13,Champions,26-40
+CUST10788,Manikya Choudhary,xbobal@goda-raju.net,Male,57,Ahmedabad,Widowed,2,2021-10-05,25,30930.19,59,2,4,5,245,11,Loyal Customers,56-75
+CUST10789,Baiju Lala,varugheseadira@thaker-lall.com,Female,24,Ahmedabad,Single,1,2023-02-03,29,27519.93,26,3,5,4,354,12,Loyal Customers,18-25
+CUST10790,Ryan Lad,ikuruvilla@yahoo.com,Female,53,Hyderabad,Married,0,2022-11-15,23,18209.09,71,2,3,2,232,7,At Risk,41-55
+CUST10791,Heer Bedi,rashadora@kakar-zachariah.com,Female,53,Mumbai,Divorced,0,2021-04-14,20,18253.63,15,4,2,2,422,8,Potential Loyalists,41-55
+CUST10792,Sahil Kant,karanjhanvi@yahoo.com,Female,39,Delhi,Divorced,0,2022-09-19,27,28794.09,109,1,4,5,145,10,At Risk,26-40
+CUST10793,Rohan Randhawa,bhallanakul@kapur-goswami.com,Not Disclosed,30,Delhi,Married,2,2020-07-29,20,21112.04,91,1,2,2,122,5,Lost,26-40
+CUST10794,Trisha Sampath,zarasangha@venkataraman-gandhi.net,Not Disclosed,54,Kolkata,Single,0,2021-03-19,23,21193.38,76,2,3,2,232,7,At Risk,41-55
+CUST10795,Armaan Bala,charvikaran@kumar.com,Female,61,Mumbai,Single,1,2021-07-24,21,21806.47,1,5,2,3,523,10,Potential Loyalists,56-75
+CUST10796,Devansh Doshi,ndara@dalia.com,Not Disclosed,69,Bangalore,Single,2,2023-01-05,22,21956.21,24,4,2,3,423,9,Potential Loyalists,56-75
+CUST10797,Hansh Mannan,sumersamra@grewal.info,Female,59,Kolkata,Married,0,2022-12-06,29,30935.2,7,5,5,5,555,15,Champions,56-75
+CUST10798,Arhaan Sankaran,vaibhavsabharwal@yahoo.com,Male,57,Pune,Divorced,3,2022-07-01,18,17864.55,403,1,1,1,111,3,Lost,56-75
+CUST10799,Armaan Lala,madhuprana@dhaliwal.org,Not Disclosed,34,Hyderabad,Divorced,2,2023-11-01,19,22146.55,32,3,1,3,313,7,Others,26-40
+CUST10800,Armaan Rajagopalan,wborde@walla-vohra.com,Male,60,Ahmedabad,Divorced,3,2021-11-14,19,16643.15,38,3,1,1,311,5,Others,56-75
+CUST10801,Parinaaz Gala,manikyaganguly@kannan.org,Not Disclosed,27,Ahmedabad,Divorced,1,2022-12-08,15,17885.86,4,5,1,1,511,7,Others,26-40
+CUST10802,Jiya Bali,abramshenoy@hotmail.com,Female,50,Hyderabad,Married,1,2023-11-01,23,21800.81,20,4,3,3,433,10,Potential Loyalists,41-55
+CUST10803,Kimaya Din,korpalishita@zacharia.org,Male,24,Hyderabad,Divorced,0,2023-05-13,27,31343.62,53,2,4,5,245,11,Loyal Customers,18-25
+CUST10804,Prisha Singhal,ezachariah@yahoo.com,Female,32,Bangalore,Single,2,2023-12-03,20,16082.79,12,4,2,1,421,7,Potential Loyalists,26-40
+CUST10805,Divyansh Sane,subramanianmanikya@chauhan-bahl.org,Female,34,Ahmedabad,Married,2,2024-03-08,22,27274.81,36,3,2,4,324,9,Big Spenders,26-40
+CUST10806,Kiara Goda,dguha@bal.org,Female,20,Mumbai,Married,2,2024-05-22,21,25299.11,4,5,2,4,524,11,Potential Loyalists,18-25
+CUST10807,Nitara Vora,behlshalv@gmail.com,Female,37,Chennai,Widowed,2,2023-10-07,15,15923.74,56,2,1,1,211,4,Others,26-40
+CUST10808,Anahita Buch,esastry@arya.com,Female,57,Hyderabad,Divorced,3,2022-01-20,22,23879.43,2,5,2,3,523,10,Potential Loyalists,56-75
+CUST10809,Nitya Rege,rajuseher@ramesh.com,Female,48,Lucknow,Married,2,2024-04-03,18,15454.71,1,5,1,1,511,7,Others,41-55
+CUST10810,Onkar Balasubramanian,aaina37@gmail.com,Female,27,Kolkata,Single,0,2021-05-21,17,14250.39,23,4,1,1,411,6,Others,26-40
+CUST10811,Lakshay Chopra,zainrau@kannan-gandhi.com,Male,67,Pune,Married,1,2020-11-14,26,23363.35,77,2,4,3,243,9,Loyal Customers,56-75
+CUST10812,Aaina Batra,taran18@hotmail.com,Female,20,Ahmedabad,Divorced,2,2023-06-11,16,18133.48,41,3,1,1,311,5,Others,18-25
+CUST10813,Kiaan Dewan,aniruddh33@yahoo.com,Not Disclosed,61,Lucknow,Widowed,2,2022-07-13,27,20536.39,99,1,4,2,142,7,At Risk,56-75
+CUST10814,Pari Raman,tyohannan@hotmail.com,Female,45,Chennai,Widowed,2,2021-12-15,22,21941.29,14,4,2,3,423,9,Potential Loyalists,41-55
+CUST10815,Sana Majumdar,urvigarg@kale.com,Not Disclosed,45,Kolkata,Divorced,3,2023-08-19,16,22271.44,87,1,1,3,113,5,Others,41-55
+CUST10816,Divit Varkey,zarakale@yahoo.com,Male,64,Bangalore,Divorced,3,2020-10-27,26,27770.24,20,4,4,4,444,12,Champions,56-75
+CUST10817,Vardaniya Dua,kkhare@mangat.net,Not Disclosed,45,Kolkata,Single,2,2022-10-10,21,20549.48,150,1,2,2,122,5,Lost,41-55
+CUST10818,Zara Cheema,mannevidur@yahoo.com,Female,21,Kolkata,Married,0,2020-09-13,21,22551.33,270,1,2,3,123,6,Others,18-25
+CUST10819,Nitya Mane,skanda@hotmail.com,Male,72,Pune,Widowed,0,2022-09-28,17,28195.23,203,1,1,5,115,7,Others,56-75
+CUST10820,Hiran Luthra,sethiaradhya@yahoo.com,Male,32,Lucknow,Single,2,2022-02-02,22,23497.05,20,4,2,3,423,9,Potential Loyalists,26-40
+CUST10821,Nitara Babu,dsani@brahmbhatt-mannan.com,Female,50,Pune,Married,1,2022-04-05,15,14003.31,89,1,1,1,111,3,Lost,41-55
+CUST10822,Seher Hegde,wsinha@raj.biz,Female,54,Bangalore,Single,1,2021-05-09,24,22563.53,17,4,3,3,433,10,Potential Loyalists,41-55
+CUST10823,Mehul Som,srinivasyasmin@hotmail.com,Not Disclosed,33,Bangalore,Single,0,2023-02-05,19,16619.39,40,3,1,1,311,5,Others,26-40
+CUST10824,Damini Singhal,laganvora@yahoo.com,Not Disclosed,18,Mumbai,Divorced,0,2021-10-26,15,13214.18,97,1,1,1,111,3,Lost,18-25
+CUST10825,Farhan Sen,raynehmat@kothari.info,Male,21,Ahmedabad,Married,0,2020-09-27,22,25054.13,47,2,2,4,224,8,Others,18-25
+CUST10826,Mamooty Sangha,dchad@karan-bains.com,Not Disclosed,28,Lucknow,Widowed,0,2022-07-16,15,13115.82,146,1,1,1,111,3,Lost,26-40
+CUST10827,Lakshay Ratti,gokulandra@ratti-anand.biz,Male,22,Hyderabad,Married,2,2022-09-18,19,19921.81,25,3,1,2,312,6,Others,18-25
+CUST10828,Taran Ganesan,samarth85@balan.com,Male,68,Kolkata,Widowed,0,2023-03-07,24,23479.19,21,4,3,3,433,10,Potential Loyalists,56-75
+CUST10829,Samaira Arya,chandravidur@hotmail.com,Male,69,Pune,Married,0,2020-12-20,26,27033.03,64,2,4,4,244,10,Loyal Customers,56-75
+CUST10830,Mahika Bhakta,ybains@yahoo.com,Not Disclosed,27,Hyderabad,Married,2,2022-10-25,22,21030.28,9,5,2,2,522,9,Potential Loyalists,26-40
+CUST10831,Ishita Agarwal,vbalay@yahoo.com,Not Disclosed,27,Jaipur,Divorced,4,2021-06-30,36,36714.39,46,2,5,5,255,12,Loyal Customers,26-40
+CUST10832,Biju Warrior,laganahuja@gmail.com,Not Disclosed,41,Delhi,Divorced,1,2024-06-11,22,17777.44,7,5,2,1,521,8,Potential Loyalists,41-55
+CUST10833,Manjari Mander,majumdararhaan@hotmail.com,Male,60,Lucknow,Widowed,1,2022-06-22,30,30481.37,7,5,5,5,555,15,Champions,56-75
+CUST10834,Chirag Ahluwalia,mamootyagarwal@babu.org,Not Disclosed,54,Jaipur,Married,3,2021-04-16,24,26357.44,12,4,3,4,434,11,Potential Loyalists,41-55
+CUST10835,Kimaya Sarraf,kohliumang@yahoo.com,Not Disclosed,55,Delhi,Widowed,2,2023-06-26,17,22525.16,53,2,1,3,213,6,Others,41-55
+CUST10836,Nirvaan Barman,prishadora@baral.com,Female,32,Pune,Widowed,1,2021-04-09,21,19923.1,3,5,2,2,522,9,Potential Loyalists,26-40
+CUST10837,Alisha Shetty,nishith22@hotmail.com,Not Disclosed,29,Mumbai,Single,4,2021-02-14,19,15354.51,42,3,1,1,311,5,Others,26-40
+CUST10838,Aarna Barad,trishabalan@hotmail.com,Not Disclosed,47,Bangalore,Widowed,1,2023-11-02,21,23994.36,10,5,2,3,523,10,Potential Loyalists,41-55
+CUST10839,Ranbir Aggarwal,lchar@gmail.com,Female,27,Pune,Married,1,2023-06-17,27,19030.18,149,1,4,2,142,7,At Risk,26-40
+CUST10840,Damini Krishnamurthy,sehermann@yahoo.com,Not Disclosed,36,Lucknow,Married,0,2022-01-27,24,35835.93,97,1,3,5,135,9,At Risk,26-40
+CUST10841,Aradhya Kumar,dbhakta@gmail.com,Male,36,Delhi,Single,2,2024-03-17,24,25661.36,43,2,3,4,234,9,At Risk,26-40
+CUST10842,Sahil Rana,vgrewal@hotmail.com,Female,50,Hyderabad,Divorced,1,2024-04-10,25,22698.11,2,5,4,3,543,12,Loyal Customers,41-55
+CUST10843,Ivana Mander,jchowdhury@yahoo.com,Male,42,Hyderabad,Single,1,2020-12-15,19,12559.82,46,2,1,1,211,4,Others,41-55
+CUST10844,Shayak Sagar,arnavbhalla@hotmail.com,Female,57,Hyderabad,Widowed,0,2023-09-25,18,19339.18,110,1,1,2,112,4,Lost,56-75
+CUST10845,Gatik Seshadri,raghav15@yahoo.com,Female,38,Kolkata,Married,2,2021-01-01,20,16561.88,368,1,2,1,121,4,Lost,26-40
+CUST10846,Elakshi Shan,krishshlok@hotmail.com,Male,50,Mumbai,Widowed,3,2021-02-02,25,22163.36,59,2,4,3,243,9,Loyal Customers,41-55
+CUST10847,Divyansh Som,bhaminidara@ganguly-bains.com,Male,50,Pune,Widowed,1,2021-02-06,21,20806.64,31,3,2,2,322,7,Others,41-55
+CUST10848,Abram Kala,ishita93@yahoo.com,Female,19,Lucknow,Widowed,1,2024-02-21,23,22324.81,27,3,3,3,333,9,Others,18-25
+CUST10849,Mohanlal Chandra,tiyasidhu@gola.com,Male,51,Mumbai,Single,4,2021-03-13,23,22204.8,15,4,3,3,433,10,Potential Loyalists,41-55
+CUST10850,Lakshay Jain,nakulthaker@bora-rana.org,Not Disclosed,74,Hyderabad,Divorced,0,2021-06-20,16,15421.67,115,1,1,1,111,3,Lost,56-75
+CUST10851,Jivika Edwin,hrishita99@dara-vaidya.com,Male,46,Bangalore,Widowed,0,2024-07-03,38,33390.42,26,3,5,5,355,13,Loyal Customers,41-55
+CUST10852,Arhaan Bobal,kamdarbaiju@varghese-sekhon.info,Female,50,Kolkata,Single,1,2021-04-14,24,26406.03,26,3,3,4,334,10,Big Spenders,41-55
+CUST10853,Aaryahi Chokshi,sara21@deep.com,Male,62,Kolkata,Widowed,1,2024-03-28,12,14743.76,3,5,1,1,511,7,Others,56-75
+CUST10854,Piya Brahmbhatt,tailoranahita@hotmail.com,Male,51,Kolkata,Married,4,2022-10-12,29,32764.66,18,4,5,5,455,14,Champions,41-55
+CUST10855,Manjari Tandon,agrawaltiya@anand.com,Male,28,Hyderabad,Married,1,2023-11-18,24,27415.04,21,4,3,4,434,11,Potential Loyalists,26-40
+CUST10856,Alisha Bains,rohanchaudhry@sinha.org,Not Disclosed,39,Ahmedabad,Widowed,2,2022-02-22,20,22478.69,158,1,2,3,123,6,Others,26-40
+CUST10857,Umang Lata,jiyasavant@dugar.net,Not Disclosed,54,Jaipur,Married,2,2024-02-06,16,16668.03,20,4,1,1,411,6,Others,41-55
+CUST10858,Nitara Krish,abandi@dutta-mangat.com,Male,36,Delhi,Single,2,2023-12-30,21,20033.5,12,4,2,2,422,8,Potential Loyalists,26-40
+CUST10859,Hridaan Sarraf,kashyapnirvi@tella-uppal.com,Not Disclosed,38,Delhi,Married,1,2022-01-17,23,26617.02,72,2,3,4,234,9,At Risk,26-40
+CUST10860,Veer Anne,salvitanya@hotmail.com,Male,44,Bangalore,Single,2,2023-04-29,15,14256.91,25,3,1,1,311,5,Others,41-55
+CUST10861,Vritika Dey,khannaanika@gmail.com,Not Disclosed,26,Chennai,Divorced,1,2021-02-23,26,29502.27,100,1,4,5,145,10,At Risk,26-40
+CUST10862,Zaina Acharya,pbadami@gmail.com,Not Disclosed,30,Kolkata,Widowed,2,2022-12-28,27,26850.95,31,3,4,4,344,11,Loyal Customers,26-40
+CUST10863,Pari Luthra,aarush03@viswanathan.biz,Male,72,Kolkata,Divorced,0,2023-09-05,21,20022.62,57,2,2,2,222,6,Others,56-75
+CUST10864,Samaira Agate,uchhabra@krishnamurthy-sodhi.com,Male,55,Chennai,Divorced,2,2021-10-04,30,24306.49,15,4,5,3,453,12,Loyal Customers,41-55
+CUST10865,Zoya Madan,valadivit@yahoo.com,Not Disclosed,18,Delhi,Widowed,2,2024-04-24,21,23217.07,10,5,2,3,523,10,Potential Loyalists,18-25
+CUST10866,Bhamini Ram,faiyazsarma@yahoo.com,Female,37,Bangalore,Divorced,2,2020-12-24,22,21494.56,105,1,2,3,123,6,Others,26-40
+CUST10867,Biju Bhagat,chandshayak@yahoo.com,Not Disclosed,32,Chennai,Divorced,0,2021-08-22,21,18119.4,130,1,2,1,121,4,Lost,26-40
+CUST10868,Rhea Kohli,prisha47@gmail.com,Male,21,Mumbai,Married,2,2023-10-09,21,17401.79,17,4,2,1,421,7,Potential Loyalists,18-25
+CUST10869,Elakshi Atwal,ehsaanshanker@barad-bhat.com,Female,63,Mumbai,Divorced,2,2023-05-20,23,21041.14,48,2,3,2,232,7,At Risk,56-75
+CUST10870,Ojas Saini,tarinisankar@bera-kar.com,Not Disclosed,75,Ahmedabad,Single,2,2023-12-12,22,24694.72,7,5,2,4,524,11,Potential Loyalists,56-75
+CUST10871,Alia Manne,lallkismat@gmail.com,Male,74,Mumbai,Married,4,2021-12-12,27,30129.99,15,4,4,5,445,13,Champions,56-75
+CUST10872,Onkar Halder,ygupta@gmail.com,Female,40,Ahmedabad,Widowed,0,2022-07-25,23,22676.86,13,4,3,3,433,10,Potential Loyalists,26-40
+CUST10873,Vardaniya Rattan,chadhabhamini@virk-aurora.com,Male,37,Kolkata,Married,0,2022-03-05,28,21159.68,38,3,5,2,352,10,Loyal Customers,26-40
+CUST10874,Piya Kulkarni,valatarini@gmail.com,Not Disclosed,45,Lucknow,Divorced,0,2023-09-08,26,28196.94,1,5,4,5,545,14,Champions,41-55
+CUST10875,Alisha Shere,tdora@barad-kulkarni.org,Male,67,Pune,Married,4,2022-09-19,30,26126.71,49,2,5,4,254,11,Loyal Customers,56-75
+CUST10876,Aaryahi Dutt,zroy@hotmail.com,Female,22,Lucknow,Married,1,2024-06-13,29,36661.47,7,5,5,5,555,15,Champions,18-25
+CUST10877,Jiya Sathe,tiyajain@srivastava.com,Not Disclosed,27,Bangalore,Widowed,0,2023-03-30,23,22304.11,26,3,3,3,333,9,Others,26-40
+CUST10878,Shlok Sengupta,kimayasastry@swamy.com,Not Disclosed,64,Chennai,Married,0,2022-09-05,27,27597.7,1,5,4,4,544,13,Champions,56-75
+CUST10879,Priyansh Koshy,qvasa@din-edwin.com,Not Disclosed,74,Delhi,Married,2,2020-09-25,35,35802.26,77,2,5,5,255,12,Loyal Customers,56-75
+CUST10880,Misha Rao,ojasbhasin@bains.com,Not Disclosed,35,Ahmedabad,Divorced,0,2021-05-13,23,28125.3,32,3,3,5,335,11,Big Spenders,26-40
+CUST10881,Sara Rege,jayeshjoshi@rama-sinha.com,Male,62,Mumbai,Single,2,2022-10-16,27,26680.21,51,2,4,4,244,10,Loyal Customers,56-75
+CUST10882,Prisha Sur,tanya22@tella-varty.com,Not Disclosed,45,Kolkata,Divorced,2,2020-09-29,25,25680.32,21,4,4,4,444,12,Champions,41-55
+CUST10883,Riya Sule,shaanraj@gmail.com,Female,45,Chennai,Widowed,1,2024-03-17,25,28496.12,36,3,4,5,345,12,Loyal Customers,41-55
+CUST10884,Anya Dhaliwal,wchoudhury@gmail.com,Female,29,Ahmedabad,Single,1,2023-03-27,21,22064.54,82,1,2,3,123,6,Others,26-40
+CUST10885,Jivika Dash,uthkarshchad@gmail.com,Not Disclosed,72,Mumbai,Widowed,0,2023-08-04,15,17224.81,13,4,1,1,411,6,Others,56-75
+CUST10886,Sara Balakrishnan,rameshcharvi@seshadri-arora.info,Male,23,Lucknow,Widowed,0,2023-07-17,30,29984.92,12,4,5,5,455,14,Champions,18-25
+CUST10887,Raghav Setty,fbhargava@yahoo.com,Not Disclosed,33,Bangalore,Widowed,2,2021-09-09,25,20054.98,180,1,4,2,142,7,At Risk,26-40
+CUST10888,Adira Chaudhari,darshitsaraf@seshadri.com,Not Disclosed,57,Kolkata,Married,1,2024-05-14,15,10537.46,42,3,1,1,311,5,Others,56-75
+CUST10889,Hiran Choudhry,indranil11@hotmail.com,Not Disclosed,35,Bangalore,Married,0,2022-01-23,19,19827.05,56,2,1,2,212,5,Others,26-40
+CUST10890,Miraan Talwar,ganesanlavanya@gulati.org,Female,40,Delhi,Single,3,2021-05-30,22,26338.17,75,2,2,4,224,8,Others,26-40
+CUST10891,Tanya Karpe,pihu45@hotmail.com,Not Disclosed,32,Hyderabad,Divorced,2,2023-06-27,16,13832.57,23,4,1,1,411,6,Others,26-40
+CUST10892,Diya Bassi,akarshthakur@dasgupta.biz,Not Disclosed,46,Delhi,Widowed,1,2023-11-21,28,29606.61,2,5,5,5,555,15,Champions,41-55
+CUST10893,Emir Guha,darshitchopra@dugar.com,Male,29,Lucknow,Single,1,2021-11-21,27,28337.43,20,4,4,5,445,13,Champions,26-40
+CUST10894,Prerak Ghose,badal73@hotmail.com,Male,61,Pune,Single,4,2023-12-29,17,13560.69,99,1,1,1,111,3,Lost,56-75
+CUST10895,Indrans Hayer,sakshamgara@gmail.com,Female,31,Delhi,Single,2,2021-01-15,25,17686.57,11,5,4,1,541,10,Loyal Customers,26-40
+CUST10896,Yakshit Sethi,pgoda@yadav.com,Female,39,Kolkata,Divorced,1,2022-09-07,30,31227.15,9,5,5,5,555,15,Champions,26-40
+CUST10897,Parinaaz Ramanathan,rsathe@yahoo.com,Female,51,Lucknow,Single,0,2022-06-16,30,31665.44,120,1,5,5,155,11,At Risk,41-55
+CUST10898,Mehul Batra,alishacherian@yahoo.com,Female,40,Jaipur,Widowed,1,2020-10-30,20,25784.1,62,2,2,4,224,8,Others,26-40
+CUST10899,Samaira Hayre,jivikaram@amble-dhingra.com,Male,46,Chennai,Single,0,2021-04-07,15,17193.22,23,4,1,1,411,6,Others,41-55
+CUST10900,Dhanuk Zacharia,maneishita@hotmail.com,Female,44,Bangalore,Married,0,2023-12-19,15,15691.76,15,4,1,1,411,6,Others,41-55
+CUST10901,Rasha Khalsa,tedwin@ratta-kunda.com,Not Disclosed,57,Mumbai,Married,2,2020-09-26,24,23355.42,133,1,3,3,133,7,At Risk,56-75
+CUST10902,Lavanya Buch,zkrish@hotmail.com,Female,21,Delhi,Divorced,2,2023-08-05,25,36752.84,30,3,4,5,345,12,Loyal Customers,18-25
+CUST10903,Yuvraj  Ram,sehgaltarini@yahoo.com,Male,29,Jaipur,Widowed,1,2021-07-14,25,22768.65,34,3,4,3,343,10,Loyal Customers,26-40
+CUST10904,Prisha Chandran,emirsarkar@gmail.com,Male,47,Kolkata,Single,0,2020-10-24,23,19849.49,524,1,3,2,132,6,At Risk,41-55
+CUST10905,Kanav Bala,arnav84@chandran.net,Female,50,Ahmedabad,Widowed,3,2024-04-22,27,27108.32,4,5,4,4,544,13,Champions,41-55
+CUST10906,Onkar Bajaj,sekhontanya@rajagopalan.com,Not Disclosed,45,Bangalore,Married,1,2020-11-06,20,19197.04,184,1,2,2,122,5,Lost,41-55
+CUST10907,Shaan Boase,xmann@agarwal.com,Male,55,Chennai,Married,0,2023-10-05,18,13389.13,17,4,1,1,411,6,Others,41-55
+CUST10908,Madhav Talwar,ekata@deshmukh.com,Male,30,Mumbai,Divorced,0,2024-01-16,23,19158.38,42,3,3,2,332,8,Others,26-40
+CUST10909,Riaan Manne,samarbawa@mani.com,Not Disclosed,51,Jaipur,Widowed,1,2023-12-12,23,22205.51,48,2,3,3,233,8,At Risk,41-55
+CUST10910,Abram Dey,taradalal@chaudhary.com,Male,68,Hyderabad,Single,0,2021-06-05,17,17808.24,27,3,1,1,311,5,Others,56-75
+CUST10911,Samaira Ben,kaulojas@yahoo.com,Not Disclosed,52,Mumbai,Married,3,2022-04-09,22,18957.46,11,5,2,2,522,9,Potential Loyalists,41-55
+CUST10912,Akarsh Ganesan,dasguptaira@gmail.com,Male,69,Mumbai,Married,1,2023-09-10,22,27124.53,97,1,2,4,124,7,Others,56-75
+CUST10913,Divit D’Alia,mannat51@devi.com,Male,41,Chennai,Married,0,2020-10-13,20,18126.92,223,1,2,1,121,4,Lost,41-55
+CUST10914,Anvi Bala,bsehgal@gmail.com,Female,40,Lucknow,Single,1,2021-07-29,22,20289.16,15,4,2,2,422,8,Potential Loyalists,26-40
+CUST10915,Rohan Kohli,bdutt@arya.com,Not Disclosed,47,Mumbai,Divorced,1,2021-12-25,22,23520.31,14,4,2,3,423,9,Potential Loyalists,41-55
+CUST10916,Hunar Ramesh,imadan@hotmail.com,Female,61,Kolkata,Divorced,2,2021-08-06,26,24754.51,2,5,4,4,544,13,Champions,56-75
+CUST10917,Tanya Lanka,zaina72@hotmail.com,Female,36,Delhi,Single,2,2023-07-26,15,15907.14,17,4,1,1,411,6,Others,26-40
+CUST10918,Madhav Ben,abramravi@barman.net,Female,22,Hyderabad,Single,2,2021-06-19,15,12886.98,56,2,1,1,211,4,Others,18-25
+CUST10919,Kabir Gola,sarajoshi@kashyap.com,Male,48,Delhi,Married,4,2024-02-03,27,26190.28,6,5,4,4,544,13,Champions,41-55
+CUST10920,Yuvaan Sha,hiran93@gade-chandra.net,Male,36,Ahmedabad,Widowed,1,2022-08-16,19,18680.82,65,2,1,2,212,5,Others,26-40
+CUST10921,Sahil Kannan,qborra@bumb.info,Not Disclosed,54,Jaipur,Married,2,2023-11-21,18,17668.27,39,3,1,1,311,5,Others,41-55
+CUST10922,Arnav Iyengar,akulkarni@gmail.com,Female,23,Mumbai,Single,4,2024-05-09,19,19132.51,1,5,1,2,512,8,Others,18-25
+CUST10923,Vanya Rattan,tripathiindrans@ramachandran-sekhon.com,Not Disclosed,57,Pune,Married,2,2024-03-29,23,21375.34,16,4,3,3,433,10,Potential Loyalists,56-75
+CUST10924,Vihaan Bhatia,ghosejayan@sani.com,Female,29,Lucknow,Widowed,1,2022-09-08,28,26685.96,28,3,5,4,354,12,Loyal Customers,26-40
+CUST10925,Trisha Lad,cjani@shere.com,Not Disclosed,47,Hyderabad,Married,3,2022-04-25,29,29265.13,22,4,5,5,455,14,Champions,41-55
+CUST10926,Samarth Singhal,alisha62@gmail.com,Male,36,Ahmedabad,Widowed,1,2022-02-27,23,23250.69,64,2,3,3,233,8,At Risk,26-40
+CUST10927,Stuvan Sarraf,damini60@yahoo.com,Female,66,Delhi,Single,0,2023-07-14,29,27206.3,25,3,5,4,354,12,Loyal Customers,56-75
+CUST10928,Shamik Bala,jayesh89@tripathi.net,Female,42,Hyderabad,Widowed,0,2023-10-19,29,31764.98,9,5,5,5,555,15,Champions,41-55
+CUST10929,Tushar Vohra,chackojivin@hotmail.com,Not Disclosed,71,Bangalore,Widowed,1,2021-04-25,13,13706.67,109,1,1,1,111,3,Lost,56-75
+CUST10930,Mishti Kapoor,dyalneysa@anand.info,Not Disclosed,27,Delhi,Married,0,2022-02-06,30,33656.34,25,3,5,5,355,13,Loyal Customers,26-40
+CUST10931,Raghav Baral,obhalla@sridhar.com,Male,66,Jaipur,Widowed,2,2021-11-20,28,28500.11,4,5,5,5,555,15,Champions,56-75
+CUST10932,Nakul Babu,lagan31@gmail.com,Female,37,Pune,Married,0,2022-11-03,19,16020.53,30,3,1,1,311,5,Others,26-40
+CUST10933,Mishti Dey,tusharkar@vala-gala.com,Female,45,Lucknow,Divorced,1,2023-07-12,19,23303.18,42,3,1,3,313,7,Others,41-55
+CUST10934,Dharmajan Kata,jivikamann@cheema.org,Female,72,Hyderabad,Divorced,0,2022-09-26,22,24971.54,66,2,2,4,224,8,Others,56-75
+CUST10935,Reyansh Sangha,majumdarnehmat@yahoo.com,Female,54,Pune,Divorced,4,2023-05-13,29,28915.94,11,5,5,5,555,15,Champions,41-55
+CUST10936,Jayesh Lall,tsaraf@issac-dalia.com,Not Disclosed,44,Ahmedabad,Divorced,3,2024-05-12,27,24698.24,19,4,4,4,444,12,Champions,41-55
+CUST10937,Jhanvi Talwar,madhavsood@gmail.com,Male,25,Chennai,Widowed,3,2022-04-30,26,16258.94,59,2,4,1,241,7,Loyal Customers,18-25
+CUST10938,Myra Tank,farhansachar@sheth-ahluwalia.com,Not Disclosed,75,Ahmedabad,Married,1,2021-10-18,19,17689.95,76,2,1,1,211,4,Others,56-75
+CUST10939,Myra Bala,bhattianahita@zacharia-vohra.com,Female,33,Bangalore,Married,0,2022-04-20,18,19939.08,71,2,1,2,212,5,Others,26-40
+CUST10940,Anaya Dada,eshani67@manda.com,Male,44,Mumbai,Widowed,1,2021-08-03,20,18430.21,1,5,2,2,522,9,Potential Loyalists,41-55
+CUST10941,Arhaan Bhattacharyya,ladojas@mahal.com,Male,22,Delhi,Married,1,2023-04-13,32,32591.3,21,4,5,5,455,14,Champions,18-25
+CUST10942,Inaaya  Tailor,shaansachar@chanda.com,Not Disclosed,42,Hyderabad,Divorced,2,2022-01-18,20,16315.07,1,5,2,1,521,8,Potential Loyalists,41-55
+CUST10943,Nitara Shan,lakshaybajaj@ganesh.biz,Female,18,Ahmedabad,Married,0,2024-04-16,18,20066.13,28,3,1,2,312,6,Others,18-25
+CUST10944,Riya Chand,bassiarmaan@krish-bakshi.com,Female,36,Ahmedabad,Widowed,1,2022-07-09,31,44784.99,40,3,5,5,355,13,Loyal Customers,26-40
+CUST10945,Zoya Varughese,nakul34@gmail.com,Not Disclosed,65,Bangalore,Single,3,2023-04-03,34,31920.01,20,4,5,5,455,14,Champions,56-75
+CUST10946,Ranbir Venkataraman,armaan13@gmail.com,Male,51,Pune,Widowed,0,2021-04-06,16,14499.78,22,4,1,1,411,6,Others,41-55
+CUST10947,Lakshay Rao,yissac@sankar-goyal.info,Male,40,Chennai,Divorced,0,2022-04-01,20,15859.87,22,4,2,1,421,7,Potential Loyalists,26-40
+CUST10948,Neelofar Date,jainyuvraj@sur-sastry.biz,Female,69,Pune,Single,1,2024-02-22,19,13705.96,52,2,1,1,211,4,Others,56-75
+CUST10949,Navya Chaudhari,aniruddh60@agate-jaggi.com,Not Disclosed,58,Hyderabad,Divorced,4,2021-05-12,15,17746.72,12,4,1,1,411,6,Others,56-75
+CUST10950,Vedika Dave,mamootysani@boase.com,Female,28,Ahmedabad,Divorced,1,2022-11-22,28,29570.54,56,2,5,5,255,12,Loyal Customers,26-40
+CUST10951,Mohanlal Deep,hansriaan@gmail.com,Male,75,Mumbai,Married,4,2023-11-29,27,23076.04,17,4,4,3,443,11,Loyal Customers,56-75
+CUST10952,Anay Kala,tiwarijayant@dash.org,Female,38,Chennai,Widowed,0,2023-04-06,22,24999.45,129,1,2,4,124,7,Others,26-40
+CUST10953,Vanya Barad,tarathakkar@manda-mani.com,Male,66,Ahmedabad,Single,1,2022-06-20,23,24980.94,44,2,3,4,234,9,At Risk,56-75
+CUST10954,Chirag Sen,divitbhatt@varma.com,Not Disclosed,54,Mumbai,Widowed,1,2024-03-10,20,21868.97,27,3,2,3,323,8,Others,41-55
+CUST10955,Zain Goel,karanzoya@rau.com,Female,70,Mumbai,Widowed,0,2022-05-19,27,28094.19,7,5,4,5,545,14,Champions,56-75
+CUST10956,Kanav Gola,rati35@yahoo.com,Not Disclosed,54,Mumbai,Widowed,0,2024-04-09,23,21801.31,1,5,3,3,533,11,Potential Loyalists,41-55
+CUST10957,Yuvraj  Basu,sarakapur@hotmail.com,Male,40,Lucknow,Single,2,2024-05-18,21,24385.52,19,4,2,4,424,10,Potential Loyalists,26-40
+CUST10958,Madhav Gaba,dagate@yahoo.com,Female,73,Jaipur,Divorced,0,2023-01-11,28,27937.87,8,5,5,5,555,15,Champions,56-75
+CUST10959,Devansh Din,samarth67@sami.com,Male,26,Pune,Widowed,0,2021-02-10,30,25566.5,62,2,5,4,254,11,Loyal Customers,26-40
+CUST10960,Uthkarsh Sawhney,doraanahi@hotmail.com,Not Disclosed,50,Delhi,Widowed,1,2021-07-05,23,21344.57,46,2,3,3,233,8,At Risk,41-55
+CUST10961,Neelofar Agate,wkrish@babu.biz,Not Disclosed,36,Delhi,Single,3,2024-07-05,18,18227.68,10,5,1,2,512,8,Others,26-40
+CUST10962,Lagan Vala,adah76@yahoo.com,Female,27,Chennai,Married,0,2023-09-13,18,17069.37,29,3,1,1,311,5,Others,26-40
+CUST10963,Jivin Kunda,divyanshsetty@srivastava-gole.com,Female,25,Lucknow,Divorced,2,2020-11-03,29,31282.64,78,1,5,5,155,11,At Risk,18-25
+CUST10964,Rania Manne,hridaan82@gmail.com,Male,73,Hyderabad,Divorced,0,2021-05-04,21,19290.6,88,1,2,2,122,5,Lost,56-75
+CUST10965,Nehmat Sur,chaudhurijivika@korpal-singh.com,Male,39,Delhi,Married,2,2021-08-31,29,25945.1,24,4,5,4,454,13,Champions,26-40
+CUST10966,Dhanuk Kala,jivin73@shanker-tata.org,Female,53,Lucknow,Single,1,2021-12-10,27,29347.84,10,5,4,5,545,14,Champions,41-55
+CUST10967,Zoya Dhar,usom@sangha.com,Female,70,Jaipur,Widowed,1,2023-01-04,20,18966.96,125,1,2,2,122,5,Lost,56-75
+CUST10968,Vardaniya Behl,anahiseth@gmail.com,Not Disclosed,67,Jaipur,Widowed,2,2021-08-27,18,16979.79,3,5,1,1,511,7,Others,56-75
+CUST10969,Zeeshan Sood,anahita77@reddy.com,Not Disclosed,71,Bangalore,Single,0,2023-09-22,17,17819.05,9,5,1,1,511,7,Others,56-75
+CUST10970,Kashvi Wable,gbedi@yahoo.com,Male,59,Bangalore,Married,3,2022-03-10,24,21921.0,22,4,3,3,433,10,Potential Loyalists,56-75
+CUST10971,Stuvan Hora,pchauhan@gmail.com,Male,62,Hyderabad,Widowed,2,2024-03-02,22,26445.09,13,4,2,4,424,10,Potential Loyalists,56-75
+CUST10972,Zara Chauhan,mangatsaanvi@kohli.com,Male,75,Pune,Widowed,1,2024-01-28,20,14662.12,21,4,2,1,421,7,Potential Loyalists,56-75
+CUST10973,Dhruv Tata,zoyasahni@sawhney-dar.com,Not Disclosed,65,Kolkata,Widowed,1,2024-04-23,15,10375.62,12,4,1,1,411,6,Others,56-75
+CUST10974,Elakshi Joshi,indrans87@hotmail.com,Female,26,Hyderabad,Widowed,0,2022-12-30,24,27829.29,26,3,3,4,334,10,Big Spenders,26-40
+CUST10975,Lakshay Malhotra,inaaya-biswas@yahoo.com,Female,57,Bangalore,Widowed,0,2021-07-17,28,29704.0,69,2,5,5,255,12,Loyal Customers,56-75
+CUST10976,Armaan Aurora,xuppal@krishna.org,Female,46,Mumbai,Divorced,2,2023-08-19,24,25589.31,63,2,3,4,234,9,At Risk,41-55
+CUST10977,Myra Krishnan,rjaggi@yahoo.com,Not Disclosed,27,Ahmedabad,Widowed,3,2023-08-29,27,30372.82,22,4,4,5,445,13,Champions,26-40
+CUST10978,Dhanush Anne,chirag50@ray.com,Male,69,Lucknow,Single,2,2021-08-26,23,23094.17,109,1,3,3,133,7,At Risk,56-75
+CUST10979,Hiran Kala,shlok03@deo.com,Not Disclosed,43,Delhi,Single,0,2024-04-11,15,13406.83,24,4,1,1,411,6,Others,41-55
+CUST10980,Aradhya Sood,advik77@yahoo.com,Male,60,Delhi,Single,3,2022-07-29,20,14980.21,25,3,2,1,321,6,Others,56-75
+CUST10981,Siya Sunder,myra62@saha.info,Male,53,Ahmedabad,Single,0,2024-07-06,18,17379.42,24,4,1,1,411,6,Others,41-55
+CUST10982,Misha Lad,siyabhakta@seth-bahri.info,Female,39,Ahmedabad,Divorced,0,2022-12-03,17,18685.89,29,3,1,2,312,6,Others,26-40
+CUST10983,Mishti Bava,manikya15@dara.com,Not Disclosed,28,Kolkata,Single,1,2020-11-07,28,29173.42,36,3,5,5,355,13,Loyal Customers,26-40
+CUST10984,Diya Hayre,detarini@dey.info,Female,46,Chennai,Single,4,2021-09-17,25,27261.55,184,1,4,4,144,9,At Risk,41-55
+CUST10985,Ranbir Bava,aradhya58@deo.biz,Not Disclosed,21,Bangalore,Widowed,2,2023-06-06,29,25912.05,26,3,5,4,354,12,Loyal Customers,18-25
+CUST10986,Darshit Mand,anaya53@yahoo.com,Not Disclosed,63,Hyderabad,Married,0,2021-04-18,24,18609.5,83,1,3,2,132,6,At Risk,56-75
+CUST10987,Jayan Wagle,ojas82@gmail.com,Not Disclosed,75,Bangalore,Widowed,4,2022-03-18,20,25293.3,58,2,2,4,224,8,Others,56-75
+CUST10988,Shamik Salvi,boasekrish@mammen.com,Not Disclosed,19,Chennai,Divorced,2,2023-09-27,17,16806.78,53,2,1,1,211,4,Others,18-25
+CUST10989,Hansh Gara,bbava@yahoo.com,Male,46,Mumbai,Single,0,2022-03-14,28,32468.32,77,2,5,5,255,12,Loyal Customers,41-55
+CUST10990,Dhruv Shenoy,kumarpranay@borra-mani.com,Male,57,Chennai,Single,2,2021-03-13,23,23696.46,52,2,3,3,233,8,At Risk,56-75
+CUST10991,Kavya Kant,chareshani@saraf-kanda.com,Female,24,Hyderabad,Divorced,2,2024-05-08,21,23621.72,32,3,2,3,323,8,Others,18-25
+CUST10992,Khushi Tak,duamohanlal@anne.net,Not Disclosed,49,Pune,Married,3,2021-05-18,19,12437.01,60,2,1,1,211,4,Others,41-55
+CUST10993,Saira Chakrabarti,mandakanav@chadha.com,Male,36,Mumbai,Married,0,2021-04-22,25,29290.19,43,2,4,5,245,11,Loyal Customers,26-40
+CUST10994,Badal Saini,rajuivan@gmail.com,Not Disclosed,29,Hyderabad,Widowed,3,2023-04-13,25,29266.57,23,4,4,5,445,13,Champions,26-40
+CUST10995,Mehul Chada,hridaanagate@hotmail.com,Male,70,Hyderabad,Divorced,2,2020-07-29,21,24325.19,402,1,2,3,123,6,Others,56-75
+CUST10996,Arhaan Tara,qwali@mand-sood.com,Male,35,Delhi,Single,1,2022-07-24,21,21809.11,15,4,2,3,423,9,Potential Loyalists,26-40
+CUST10997,Mahika Uppal,vdalal@yahoo.com,Female,70,Ahmedabad,Married,3,2023-01-27,20,21120.48,32,3,2,2,322,7,Others,56-75
+CUST10998,Bhamini Aggarwal,kartik15@bajaj-singhal.com,Male,37,Jaipur,Single,0,2022-07-22,25,29494.56,126,1,4,5,145,10,At Risk,26-40
+CUST10999,Alia Sekhon,urvichadha@hotmail.com,Male,67,Hyderabad,Widowed,1,2021-09-07,23,22028.01,5,5,3,3,533,11,Potential Loyalists,56-75
